@@ -8,3 +8,4 @@ This is the wiki for SubServers 2, the rewrite of SubServers.
 ## Wiki Pages
 * Home (You are here)
 * [Install](https://github.com/ME1312/SubServers-2/wiki/Install)
+* [SubAPI](https://github.com/ME1312/SubServers-2/wiki/SubAPI)
