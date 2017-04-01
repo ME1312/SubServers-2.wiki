@@ -11,17 +11,19 @@ This page explains how to install and/or update the pre-releases of SubServers 2
 6. All SubServers.Bungee commands can be accessed in console using `/sub help`
 
 ## SubServers.Host
-1. Download your favorite commit of SubServers.Console ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
+1. Download your favorite commit of SubServers.Host ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
 2. Put it in it's own folder
-3. If your on a different network than SubServers.Bungee, Port forward the SubData Direct port (default `4391`) and whatever ports you would like to use for your server.
-4. Open config.yml for SubServers.Bungee
-5. Change `Driver` to `NETWORK`
-6. Change `Address` to the address of where SubServers.Host will be
-7. Open config.yml for SubServers.Host
-8. Change `Settings > SubData > Name` to whatever you named this host in SubServers
-9. Make sure SubData Client can connect to your SubData Server (using the ip and password in the config)
-10. You can now startup your host
-11. All SubServers.Host commands can be accessed in console by using `/help`
+3. Start SubServers.Host (it should give you an error)
+4. If your on a different network than SubServers.Bungee, Port forward the SubData Direct port (default `4391`) and whatever ports you would like to use for your server.
+5. Open config.yml for SubServers.Bungee
+6. Copy and Paste the default host config to add another host (optional)
+7. Change `Driver` to `NETWORK`
+8. Change `Address` to the address of where SubServers.Host will be
+9. Open config.yml for SubServers.Host
+10. Change `Settings > SubData > Name` to whatever you named this host in SubServers
+11. Make sure SubData Client can connect to your SubData Server (using the ip and password in the config)
+12. You can now startup your host
+13. All SubServers.Host commands can be accessed in console by using `/help`
 
 ## SubServers.Client
 1. Download your favorite commit of SubServers.Client ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
