@@ -1,4 +1,3 @@
-# How to Install/Update the Pre-Releases
 This page explains how to install and/or update the pre-releases of SubServers 2.
 
 ## SubServers.Bungee
