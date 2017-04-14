@@ -1,4 +1,3 @@
-# SubAPI
 This page will go over how to properly use SubAPI.
 
 ### Using SubAPI as a Soft Dependancy
