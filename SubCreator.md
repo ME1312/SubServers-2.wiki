@@ -19,6 +19,7 @@ This is a YAML file on the root folder, used to modify SubCreator's default conf
 ```
 Template:
   Enabled: true
+  Display: 'Example Template'
   Icon: 'redstone_torch_on'
   Build:
     Server-Type: 'Vanilla'
