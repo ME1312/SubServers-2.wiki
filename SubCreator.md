@@ -22,7 +22,7 @@ Template:
   Display: 'Example Template'
   Icon: 'redstone_torch_on'
   Build:
-    Server-Type: 'Vanilla'
+    Server-Type: 'Custom'
     Shell-Location: 'build.sh'
     Permission: '+x'
   Settings:
