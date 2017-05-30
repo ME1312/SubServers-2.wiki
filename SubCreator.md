@@ -1,4 +1,4 @@
-This page goes over the capabilities of SubCreator, and how you can create SubServers without it.
+SubCreator is the program that creates SubServers for you. This page goes over how to use it.
 
 ## Using SubCreator
 SubCreator can setup a subserver for you in only 4 arguments.<br>
