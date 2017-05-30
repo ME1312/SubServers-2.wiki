@@ -32,4 +32,4 @@ All values are Optional. This is what each one does:<br>
 `Display` - Sets the Display Name of this Template<br>
 `Icon` - Sets the Item Icon for various interfaces<br>
 `Build` - Sets the Build Options if you want to launch a build script<br>
-`Settings` - Sets the server's default options once the SubCreator is finished. Additionally, in this group strings can use these variables: `$name$`, `$template$`, `$type$`, `$version$`, and `$port$`<br><br>
+`Settings` - Sets the server's default options once the SubCreator is finished. Additionally, in this group's strings can use these variables: `$name$`, `$template$`, `$type$`, `$version$`, and `$port$`<br><br>
