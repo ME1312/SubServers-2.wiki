@@ -18,7 +18,7 @@ This is the current edition of SubData. SubServers.Bungee opens a TCP port (defa
 Of course, SubAPI handles this all for you, but if you are looking to create a custom application this information may be useful to you. The SubAPI way to create a packet is to create a new class and implement `PacketIn` and/or `PacketOut` and register it via `SubData.registerPacket()`.
 
 ### Encryption
-SubData supports AES 128, 192, and 256 bit password-based encryption if you need to turn up the security. It does this by encrypting the previously mentioned JSON packets with AES and converting the output to Base64 for compatibility reasons. Here is an example of what this type of encryption can do for you:<br>
+SubData supports AES 128, 192, and 256 bit password-based encryption if you need to turn up the security. It does this by encrypting the previously mentioned JSON packets with AES and converting the output to Base64 for compatibility reasons. Here is an example of what this type of encryption can do for you: (256 bit AES)<br>
 `{"v":"2.11.0a","h":"SubDownloadLang"}`<br>
 This simple language file request now becomes:<br>
 `IKT1NyjogzyN4NipY2S5QPBHs1yHisCTtSeYsKlRGua//JaBuL6JGDQX+YlllY6TgO8FuwplFVwr/L821rdNLhAHNO7F2plutLZ7/+L+sXYNQjEd+fvPHio=`<br>
