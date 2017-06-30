@@ -23,7 +23,7 @@ SubData supports AES 128, 192, and 256 bit password-based encryption if you need
 This simple language file request now becomes:<br>
 `IKT1NyjogzyN4NipY2S5QPBHs1yHisCTtSeYsKlRGua//JaBuL6JGDQX+YlllY6TgO8FuwplFVwr/L821rdNLhAHNO7F2plutLZ7/+L+sXYNQjEd+fvPHio=`<br>
 
-For some installs, java has disabled 192 and/or 256 bit encryption. For more information, [click here](https://crypto.stackexchange.com/questions/20524/why-there-are-limitations-on-using-encryption-with-keys-beyond-certain-length).
+For some installs, java has disabled 192 and/or 256 bit encryption. You can download a fix for this [here](http://www.oracle.com/technetwork/java/javase/downloads/jce8-download-2133166.html). For more information, [click here](https://crypto.stackexchange.com/questions/20524/why-there-are-limitations-on-using-encryption-with-keys-beyond-certain-length).
 
 To enable/disable encryption, go to your SubData settings and use one of the following values for `Encryption`: `None`, `AES-128` (or `AES` for short), `AES-192`, or `AES-256`.
 
