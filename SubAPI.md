@@ -17,7 +17,7 @@ You may want to use Maven to handle the SubAPI dependency for you. If so, here's
     </dependency>
 </dependencies>
 ```
-`artifactId` can be replaced with any of the SubData editions you see on this page<br>
+`artifactId` can be replaced with any of the SubData editions you see on this page.<br>
 `version` can be replaced with the plugin version of your choice, `-RELEASE` for the latest release, or `-SNAPSHOT` the latest unreleased version.<br>
 
 ### Using SubAPI as a Soft Dependancy
