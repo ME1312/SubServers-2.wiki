@@ -1,5 +1,25 @@
 This page will go over how to properly use SubAPI.
 
+### SubAPI via Maven
+You may want to use Maven to handle the SubAPI dependency for you. If so, here's the code you need to make it happen.
+```
+<repositories>
+    <repository>
+        <id>ME1312.net</id>
+        <url>http://src.ME1312.net/maven</url>
+    </repository>
+</repositories>
+<dependencies>
+    <dependency>
+        <groupId>net.ME1312.SubServers</groupId>
+        <artifactId>SubServers.Bungee</artifactId>
+        <version>2.11.2a</version>
+    </dependency>
+</dependencies>
+```
+`artifactId` can be replaced with any of the SubData editions you see on this page<br>
+`version` can be replaced with the plugin version of your choice, `-RELEASE` for the latest release, or `-SNAPSHOT` the latest unreleased version.<br>
+
 ### Using SubAPI as a Soft Dependancy
 A "Soft Dependancy" is where your plugin will use SubServers, but it is not required for your plugin to function properly.
 
