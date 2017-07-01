@@ -4,7 +4,7 @@ SubData, in a similar fashion to the [Plugin Messaging Channel (PMC)](https://ww
 This is the current edition of SubData. SubServers.Bungee opens a TCP port (default 4391) for other programs to communicate to each other with via JSON Packets. The packets look like this but they're minified:
 ```
 {
-  "f": "127.0.0.1:54366",
+  "f": "/127.0.0.1:54366",
   "h": "ExamplePacket",
   "v": "2.11.0a",
   "c": {
