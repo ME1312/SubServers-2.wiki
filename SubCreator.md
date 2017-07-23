@@ -22,6 +22,8 @@ Template:
   Display: 'Example Template'
   Icon: 'redstone_torch_on'
   Build:
+    Include:
+    - OtherTemplate
     Server-Type: 'Custom'
     Shell-Location: 'build.sh'
     Permission: '+x'
