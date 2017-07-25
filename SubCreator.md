@@ -22,7 +22,7 @@ Template:
   Display: 'Example Template'
   Icon: 'redstone_torch_on'
   Build:
-    Include:
+    Import:
     - OtherTemplate
     Server-Type: 'Custom'
     Shell-Location: 'build.sh'
