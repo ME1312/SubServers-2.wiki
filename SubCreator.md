@@ -12,7 +12,7 @@ SubCreator can setup a subserver for you in only 4 arguments.<br>
 SubCreator Templates are pre-made server folders with some special properties. To create a template, all you need to do is create a new folder inside the Templates directory and drop whatever files you need inside. On the SubCreator side of things, below are optional files you can use to customize the installation.<br><br>
 
 __subservers.client__:<br>
-This is an empty JSON file on the root folder, used to indicate that you would like SubServers.Client installed. It is filled with data on creation.<br><br>
+This is an empty JSON file on the root folder, used to indicate that you would like SubServers.Client installed (for compatible server types only). It is filled with data on creation.<br><br>
 
 __template.yml__:<br>
 This is a YAML file on the root folder, used to modify SubCreator's default configuration. This is it's full contents:<br>
