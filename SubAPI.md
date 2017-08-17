@@ -124,3 +124,6 @@ public class ExamplePlugin {
 So, what happens here is:<br>
 1. You've given SubAPI info about your plugin through `@SubPlugin`<br>
 2. You're listening to `SubEnableEvent` and `SubDisableEvent` to enable and disable your plugin respectively.<br>
+
+### Using SubAPI for Hosts
+Like the other editions, most of Base-API can be accessed through the method `SubAPI.getInstance()` or through events, however the SubServers part of the API of the code more closely resembles the API for [SubServers.Client](https://github.com/ME1312/SubServers-2/wiki/SubAPI#using-subapi-for-subserversclient) (being SubData packet based). Info about your plugin if needed can be retrieved through the events.
