@@ -29,10 +29,15 @@ Template:
     Permission: '+x'
   Settings:
     Motd: 'Example Setting'
+    Executable: 'java -jar myfile.jar'
 ```
 All values are Optional. This is what each one does:<br>
 `Enabled` - If the template will be available to use<br>
 `Display` - Sets the Display Name of this Template<br>
 `Icon` - Sets the Item Icon for various interfaces<br>
-`Build` - Sets SubCreator Build options<br>
-`Settings` - Sets the server's default options once the SubCreator is finished. Additionally, in this group's strings can use these variables: `$name$`, `$template$`, `$type$`, `$version$`, and `$port$`<br><br>
+`Build` - Sets build options for SubCreator<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`Import` - Import other templates by name<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`Server-Type` - Sets the server type (used in generating files)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`Shell-Location` - Launch a build script<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`Permission` Permission to give build script after copy (requires `Shell-Location`)<br>
+`Settings` - Sets the server's default options once the SubCreator is finished. Additionally, this group's strings can use these variables: `$name$`, `$template$`, `$type$`, `$version$`, and `$port$`<br><br>
