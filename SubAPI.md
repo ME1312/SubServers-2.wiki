@@ -6,7 +6,7 @@ You may want to use Maven to handle the SubAPI dependency for you. If so, here's
 <repositories>
     <repository>
         <id>ME1312.net</id>
-        <url>http://src.ME1312.net/maven</url>
+        <url>https://src.ME1312.net/maven</url>
     </repository>
 </repositories>
 <dependencies>
