@@ -9,6 +9,13 @@ This page explains how to install and/or update the pre-releases of SubServers 2
 5. You can now launch SubServers via your terminal: `java -jar SubServers.Bungee.jar`
 6. All SubServers.Bungee commands can be accessed in console using `/sub help`
 
+### Patching in BungeeCord
+This is an extra set of steps you may need to do if SubServers cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
+1. Download SubServers.Bungee.Patcher ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
+2. [Windows Only] Make sure your PATH is set correctly ([Click here](https://www.java.com/en/download/help/path.xml) for more details)
+3. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
+4. Once finished, you should be able to use the SubServers.Patched.jar
+
 ## SubServers.Host
 1. Download your favorite commit of SubServers.Host ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
 2. Put it in it's own folder
