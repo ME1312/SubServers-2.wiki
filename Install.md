@@ -1,7 +1,7 @@
 This page explains how to install and/or update the pre-releases of SubServers 2. If you are updating to or from a pre-release version it is generally recommended to update all of your SubServers add-ons with versions from the same commit. If you are having problems starting SubServers, be sure to check that your configs are up to date.
 
 ### Prerequisites
-These are the general requirements of SubServers for most platforms. Each machine running a SubServers app should be up to these standards.
+These are the general requirements of SubServers for most platforms. Machines running SubServers apps should be up to these standards.
 
 __Windows__:
 * [Java JDK 8 or above](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) ([with the PATH variable corrected as seen here](https://www.youtube.com/watch?v=OpOTVwETq74))
@@ -9,7 +9,7 @@ __Windows__:
 
 __MacOS/Linux__:
 * [Java JDK 8 or above](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-* Make sure the following commands are installed on your system:
+* Make sure the following commands are available on your system:
   * curl (or wget)
   * git
 
@@ -25,9 +25,8 @@ __MacOS/Linux__:
 ### Patching in BungeeCord
 This is an extra set of steps you may need to do if SubServers cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
 1. Download SubServers.Bungee.Patcher ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
-2. [Windows Only] Make sure your PATH is set correctly ([Click here](https://www.java.com/en/download/help/path.xml) for more details)
-3. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
-4. Once finished, you should be able to use the SubServers.Patched.jar
+2. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
+3. Once finished, you should be able to use the SubServers.Patched.jar
 
 ## SubServers.Host
 1. Download your favorite commit of SubServers.Host ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
