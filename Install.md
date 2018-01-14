@@ -1,5 +1,18 @@
 This page explains how to install and/or update the pre-releases of SubServers 2. If you are updating to or from a pre-release version it is generally recommended to update all of your SubServers add-ons with versions from the same commit. If you are having problems starting SubServers, be sure to check that your configs are up to date.
 
+### Prerequisites
+These are the general requirements of SubServers for most platforms. Each machine running a SubServers app should be up to these standards.
+
+__Windows__:
+* [Java JDK 8 or above](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) ([with the PATH variable corrected as seen here](https://www.youtube.com/watch?v=OpOTVwETq74))
+* [Git For Windows](https://git-for-windows.github.io)
+
+__MacOS/Linux__:
+* [Java JDK 8 or above](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* Make sure the following commands are installed on your system:
+  * curl (or wget)
+  * git
+
 ## SubServers.Bungee & SubServers.Sync
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
 2. Download your favorite commit of SubServers.Bungee/SubServers.Sync ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
