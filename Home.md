@@ -2,7 +2,7 @@
 This is the wiki for SubServers 2, the rewrite of SubServers.
 
 ## Plugin Pages
-> [http://www.spigotmc.org/resources/subservers-2.11264/](http://www.spigotmc.org/resources/subservers-2.11264/)<br>
+> [http://www.spigotmc.org/resources/subservers-bungee.11264/](http://www.spigotmc.org/resources/subservers-bungee.11264/)<br>
 > [http://www.spigotmc.org/resources/subservers-host.38833/](http://www.spigotmc.org/resources/subservers-host.38833/)<br>
 > [http://www.spigotmc.org/resources/subservers-sync.46124/](http://www.spigotmc.org/resources/subservers-sync.46124/)<br>
 > [http://www.spigotmc.org/resources/subservers-console.37341/](http://www.spigotmc.org/resources/subservers-console.37341/)<br>
