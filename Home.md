@@ -1,5 +1,5 @@
 ![https://s3.postimg.org/dikyxlz5v/Sub_Banner.png](https://s3.postimg.org/dikyxlz5v/Sub_Banner.png)<br>
-This is the wiki for SubServers 2, the rewrite of SubServers.
+This is the wiki for SubServers 2, the server management platform.
 
 ## Plugin Pages
 > [http://www.spigotmc.org/resources/subservers-bungee.11264/](http://www.spigotmc.org/resources/subservers-bungee.11264/)<br>
