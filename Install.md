@@ -41,7 +41,7 @@ This is an extra set of steps you may need to do if SubServers cannot find Bunge
 8. Change `Address` to the address of where SubServers.Host will be
 9. Open config.yml for SubServers.Host
 10. Enter your SubData Direct info<br>
-  10.1 Change `Settings > SubData > Name` to whatever you named this host in SubServers.Bungee's config.yml
+  10.1. Change `Settings > SubData > Name` to whatever you named this host in SubServers.Bungee's config.yml
 11. You can now startup your host
 12. All SubServers.Host commands can be accessed in console by using `/help`
 
