@@ -25,9 +25,10 @@ Template:
     Import:
     - OtherTemplate
     Server-Type: 'Custom'
-    Run-On-Finish: true
+    Use-Cache: true
     Shell-Location: 'build.sh'
     Permission: '+x'
+    Run-On-Finish: true
   Settings:
     Motd: 'Example Setting'
     Executable: 'java -jar myfile.jar'
@@ -39,7 +40,8 @@ All values are Optional. This is what each one does:<br>
 `Build` - Sets build options for SubCreator<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`Import` - Import other templates by name<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`Server-Type` - Sets the server type (used in generating files)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;`Run-On-Finish` - Sets if the server will be run once SubCreator is finished<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`Use-Cache` - Creates and forwards a valid cache directory to the build script when true<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`Shell-Location` - Launch a build script<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`Permission` Permission to give build script after copy (requires `Shell-Location`)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`Run-On-Finish` - Sets if the server will be run once SubCreator is finished<br>
 `Settings` - Sets the server's default options once the SubCreator is finished. Additionally, this group's strings can use these variables: `$name$`, `$template$`, `$type$`, `$version$`, and `$port$`<br><br>
