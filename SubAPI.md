@@ -1,4 +1,4 @@
-This page will go over how to properly use SubAPI.
+SubAPI is the way to access the server manager through custom plugins. This page goes over how get started using it.
 
 ### SubAPI via Maven
 You may want to use Maven to handle the SubAPI dependency for you. If so, here's the code you need to make it happen.
