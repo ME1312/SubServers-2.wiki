@@ -1,4 +1,4 @@
-This page explains how to install releases of SubServers 2. If you are having problems starting SubServers, be sure to check that your configs are up-to-date.
+This page explains how to install SubServers 2 Add-ons. If you are having problems starting SubServers, be sure to check that your configs are up-to-date.
 
 ### Prerequisites
 These are the general requirements of SubServers for most platforms. Machines running SubServers apps should be up to these standards.
