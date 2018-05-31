@@ -14,6 +14,8 @@ __MacOS/Linux__:
   * git
 
 ## SubServers.Bungee & SubServers.Sync
+The main SubServers 2 add-on is known as SubServers.Bungee. If you came from that page, this is probably what you're looking for.
+
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
 2. Download your favorite commit of SubServers.Bungee/SubServers.Sync ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
 3. Put them both in a folder together
@@ -28,13 +30,14 @@ This is an extra set of steps you may need to do if SubServers cannot find Bunge
 3. Once finished, you should be able to use the SubServers.Patched.jar on it's own
 
 ## SubServers.Host
+This installation can be confusing to those who are not tech savvy, so a [video version of these instructions is available here.](https://www.youtube.com/edit?o=U&video_id=CFuiMgN--yM)
+
 1. Download your favorite commit of SubServers.Host ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
 2. Put it in it's own folder
 3. Start SubServers.Host (it should give you an error)
 4. If your on a different network than SubServers.Bungee:<br>
   4.1. Port forward the SubData Direct port (default `4391`).<br>
-  4.2. Whitelist the machine running SubServers.Host in SubData<br>
-  4.3. Port forward a range of ports to use with servers hosted by SubServers.Host
+  4.2. Port forward a range of ports to use with servers hosted by SubServers.Host
 5. Open config.yml for SubServers.Bungee
 6. Copy and Paste the default host config to add another host (optional)
 7. Change `Driver` to `NETWORK`
