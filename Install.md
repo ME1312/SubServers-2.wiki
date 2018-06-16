@@ -13,26 +13,25 @@ __MacOS/Linux__:
   * curl (or wget)
   * git
 
-## SubServers.Bungee & SubServers.Sync
+## SubServers.Bungee
 The main SubServers 2 add-on is known as SubServers.Bungee. If you came from that page, this is probably what you're looking for.
 
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
-2. Download your favorite commit of SubServers.Bungee/SubServers.Sync ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
+2. Download your favorite commit of SubServers.Bungee ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Bungee.jar) for the latest commit)
 3. Put them both in a folder together
-4. For SubServers.Sync, you must enter your SubData Direct info in `~/SubServers/sync.yml`
-5. You can now launch SubServers via your terminal: `java -jar SubServers.Bungee.jar`
-6. All commands can be accessed in console using `/sub help`
+4. You can now launch SubServers via your terminal: `java -jar SubServers.Bungee.jar`
+5. All commands can be accessed in console using `/sub help`
 
 ### Patching in BungeeCord
-This is an extra set of steps you may need to do if SubServers cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
-1. Download SubServers.Bungee.Patcher ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
+This is an extra set of steps you may need to do if SubServers.Bungee cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
+1. Download SubServers.Bungee.Patcher ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Bungee.Patcher.sh) for the latest commit)
 2. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
 3. Once finished, you should be able to use the SubServers.Patched.jar on it's own
 
 ## SubServers.Host
 This installation can be confusing to those who are not tech savvy, so a [video version of these instructions is available here.](https://www.youtube.com/watch?v=CFuiMgN--yM)
 
-1. Download your favorite commit of SubServers.Host ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
+1. Download your favorite commit of SubServers.Host ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Host.jar) for the latest commit)
 2. Put it in it's own folder
 3. Start SubServers.Host (it should give you an error)
 4. If your on a different network than SubServers.Bungee:<br>
@@ -48,6 +47,21 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 11. You can now startup your host
 12. All SubServers.Host commands can be accessed in console by using `/help`
 
+## SubServers.Sync
+1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
+2. Download your favorite commit of SubServers.Sync ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Sync.jar) for the latest commit)
+3. Put them both in a folder together
+4. Start SubServers.Sync (it should give you an error)
+5. Enter your SubData Direct info in `~/SubServers/sync.yml`
+6. You can now launch SubServers via your terminal: `java -jar SubServers.Sync.jar`
+7. All commands can be accessed in console using `/sub help`
+
+### Patching in BungeeCord
+This is an extra set of steps you may need to do if SubServers.Sync cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
+1. Download SubServers.Bungee.Patcher ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Bungee.Patcher.sh) for the latest commit)
+2. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Sync.jar`
+3. Once finished, you should be able to use the SubServers.Patched.jar on it's own
+
 ## SubServers.Client
 1. Download your favorite commit of SubServers.Client ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
 2. Put SubServers.Client into your server's plugins folder
@@ -59,7 +73,7 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 7. All SubServers.Client commands can be accessed in-game by using `/sub help`
 
 ## SubServers.Console
-1. Download your favorite commit of SubServers.Console ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
+1. Download your favorite commit of SubServers.Console ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Console.jar) for the latest commit)
 2. Put SubServers.Console into your proxy's plugins
 3. Start your proxy
 4. You can now access the commands `/popouts` and `/popoutc` for subservers and subcreator instances respectively
