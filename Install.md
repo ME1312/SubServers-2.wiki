@@ -4,7 +4,7 @@ This page explains how to install SubServers 2 Add-ons. If you are having proble
 These are the general requirements of SubServers for most platforms. Machines running SubServers apps should be up to these standards.
 
 __Windows__:
-* [Java JDK 8 or above](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) ([with the PATH variable corrected as seen here](https://www.youtube.com/watch?v=OpOTVwETq74))
+* [Java JDK 8 or above](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Git For Windows](https://git-for-windows.github.io)
 
 __MacOS/Linux__:
@@ -24,9 +24,10 @@ The main SubServers 2 add-on is known as SubServers.Bungee. If you came from tha
 
 ### Patching in BungeeCord
 This is an extra set of steps you may need to do if SubServers.Bungee cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
-1. Download SubServers.Bungee.Patcher ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Bungee.Patcher.sh) for the latest commit)
-2. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
-3. Once finished, you should be able to use the SubServers.Patched.jar on it's own
+1. For Windows users, put the path to your JDK in your PATH variable. ([Click Here](https://www.youtube.com/watch?v=OpOTVwETq74) for a tutorial)
+2. Download SubServers.Bungee.Patcher ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Bungee.Patcher.sh) for the latest commit)
+3. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
+4. Once finished, you should be able to use the SubServers.Patched.jar on it's own
 
 ## SubServers.Host
 This installation can be confusing to those who are not tech savvy, so a [video version of these instructions is available here.](https://www.youtube.com/watch?v=CFuiMgN--yM)
@@ -58,9 +59,10 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 
 ### Patching in BungeeCord
 This is an extra set of steps you may need to do if SubServers.Sync cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
-1. Download SubServers.Bungee.Patcher ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Bungee.Patcher.sh) for the latest commit)
-2. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Sync.jar`
-3. Once finished, you should be able to use the SubServers.Patched.jar on it's own
+1. For Windows users, put the path to your JDK in your PATH variable. ([Click Here](https://www.youtube.com/watch?v=OpOTVwETq74) for a tutorial)
+2. Download SubServers.Bungee.Patcher ([Click Here](https://subservers.me1312.net/Artifacts/Download/#commit=Master&app=SubServers.Bungee.Patcher.sh) for the latest commit)
+3. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Sync.jar`
+4. Once finished, you should be able to use the SubServers.Patched.jar on it's own
 
 ## SubServers.Client
 1. Download your favorite commit of SubServers.Client ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
