@@ -45,7 +45,7 @@ So what happens here is:<br>
 
 __Pro-Tips for using SubServers as a Soft-Dependancy:__
 * Make sure SubServers is available using the above method before accessing SubServers classes
-* Never use imports for classes starting with "net.ME1312" or "org.json"<br>`new Version(1);` is now `new net.ME1312.SubServers.Bungee.Library.Version.Version(1);`<br>`SubAPI.getInstance();` is now `net.ME1312.SubServers.Bungee.SubAPI.getInstance();`
+* Never use imports for classes starting with "net.ME1312"<br>`new Version(1);` is now `new net.ME1312.SubServers.Bungee.Library.Version.Version(1);`<br>`SubAPI.getInstance();` is now `net.ME1312.SubServers.Bungee.SubAPI.getInstance();`
 
 ## SubServers.Bungee
 This will show how to use SubAPI for SubServers.Bungee. For more detailed information visit this page:<br>
