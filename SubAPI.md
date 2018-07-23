@@ -80,7 +80,7 @@ SubServer subserver = (serverinfo instanceof SubServer)?(SubServer)serverinfo:nu
 ```
 
 ## SubServers.Sync & SubServers.Client
-this will show how to use SubAPI for SubServers.Sync and SubServers.Client since they are extremely similar in that regard. For more detailed information visit the page for your platform:<br>
+This will show how to use SubAPI for SubServers.Sync and SubServers.Client since they are extremely similar in that regard. For more detailed information visit the page for your platform:<br>
 [http://subservers.ME1312.net/Javadoc/SubServers.Sync/](http://subservers.ME1312.net/Javadoc/SubServers.Sync/)<br>
 [http://subservers.ME1312.net/Javadoc/SubServers.Client.Bukkit/](http://subservers.ME1312.net/Javadoc/SubServers.Client.Bukkit/)<br>
 [http://subservers.ME1312.net/Javadoc/SubServers.Client.Sponge/](http://subservers.ME1312.net/Javadoc/SubServers.Client.Sponge/)
