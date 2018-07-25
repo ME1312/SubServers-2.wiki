@@ -5,7 +5,7 @@ This is the current edition of SubData. SubServers.Bungee opens a TCP port (defa
 ```
 {
   "f": "/127.0.0.1:54366",
-  "h": "ExamplePacket",
+  "h": "examplepacket",
   "v": "2.11.0a",
   "c": {
     "data": "This is a test packet"
