@@ -34,8 +34,8 @@ Template:
     Executable: 'java -jar myfile.jar'
 ```
 All values are Optional. This is what each one does:<br>
-`Enabled` - If the template will be available to use<br>
-`Display` - Sets the Display Name of this Template<br>
+`Enabled` - Whether the template will be available to use<br>
+`Display` - Sets the display name of this Template<br>
 `Icon` - Sets the Item Icon for various interfaces<br>
 `Build` - Sets build options for SubCreator<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`Import` - Import other templates by name<br>
