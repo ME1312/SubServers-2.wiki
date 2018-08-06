@@ -19,7 +19,7 @@ The text in parenthesis is the modifier of the value. The following modifiers ar
 `<Platform> Only` - The value is only required to be correct on a specific platform. All other platforms can safely ignore this value.<br>
 <br>
 ## SubServers.Bungee
-### ~/config.yml (Bungee Configuration)
+### [~/config.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Bungee/src/net/ME1312/SubServers/Bungee/Library/Files/bungee.yml) (Bungee Configuration)
 This is the main configuration file for BungeeCord itself. For values not added or modified by SubServers, please refer to the [BungeeCord configuration documentation.](https://www.spigotmc.org/wiki/bungeecord-configuration-guide/)
 ```
 servers:
@@ -41,7 +41,7 @@ servers:
 &nbsp; &nbsp; &nbsp; &nbsp; `restricted` **[Boolean]**: Require players to have a permission to be able join the server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `hidden` **[Boolean]** (Optional): Hide the server from server list commands like `/server`<br>
 <br>
-### ~/SubServers/config.yml (Global Configuration)
+### [~/SubServers/config.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Bungee/src/net/ME1312/SubServers/Bungee/Library/Files/config.yml) (Global Configuration)
 This is the main configuration file for the SubServers platform. Other add-ons use settings in this configuration in addition to their own to work properly.
 ```
 Settings:
@@ -124,14 +124,14 @@ Servers:
 &nbsp; &nbsp; &nbsp; &nbsp; `Incompatible` **[Enum Value List]** (Optional): List of subservers that cannot be run at the same time as this one<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Hidden` **[Boolean]** (Optional): Hide the server from subserver list commands like `/server`<br>
 <br>
-### ~/SubServers/lang.yml (Global Language File)
+### [~/SubServers/lang.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Bungee/src/net/ME1312/SubServers/Bungee/Library/Files/lang.yml) (Global Language File)
 This a language file containing all messages that are visible to players. It is updated quite frequently and is pretty self explanatory in it's structure. Everything in the `Lang` object is a Colored String that you may change as needed.<br>
 <br>
 ### ~/SubServers/Templates/&lt;Template Name&gt;/template.yml
 SubCreator Templates have their own directory structure and template configurations. This is covered in-depth on the [SubCreator page.](https://github.com/ME1312/SubServers-2/wiki/SubCreator#subcreator-templates)<br>
 <br>
 ## SubServers.Host
-### ~/config.yml
+### [~/config.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Host/src/net/ME1312/SubServers/Host/Library/Files/config.yml)
 ```
 Settings:
   Version: '2.11.2a+'
@@ -156,7 +156,7 @@ Settings:
 &nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic (Must match the one the server uses)<br>
 <br>
 ## SubServers.Sync
-### ~/SubServers/sync.yml
+### [~/SubServers/sync.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Sync/src/net/ME1312/SubServers/Sync/Library/Files/config.yml)
 ```
 Settings:
   Version: '2.11.2a+'
@@ -192,7 +192,7 @@ Sync:
 &nbsp; &nbsp; `Server-Priorities` **[Boolean]** (Optional): Sync `priorities` from BungeeCord's config<br>
 <br>
 ## SubServers.Client
-### &lt;Plugin Directory&gt;/config.yml
+### [&lt;Plugin Directory&gt;/config.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Client/config.yml)
 This configuration remains the same on all server platforms for ease of use.
 ```
 Settings:
