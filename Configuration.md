@@ -73,17 +73,17 @@ connection_throttle: 4000
 stats: f2876aa6-74d2-468c-90ee-1377111f1c9f
 forge_support: false
 ```
-`servers` [Object]: Settings for each Server<br>
+`servers` **[Object]**: Settings for each Server<br>
 It is required that you have at least one server defined here for BungeeCord to start. Note that servers defined here may be overridden by SubServers with the same name. When this happens, the configuration options for the SubServer will overwrite the options saved here; making the content of these values redundant.<br>
 <br>
 Children nodes:<br>
-&nbsp; &nbsp; `<Server Name>` [Object]: The name of this group of settings is the name of your server<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `display` [String] (Optional): Set the display name for the server<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `group` [String List] (Optional): Set what groups the server is in (Creates new groups when needed)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `motd` [Colored String]: Set the MOTD of the server<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `address` [Socket Address]: Tell BungeeCord how to connect to the server<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `restricted` [Boolean]: Require players to have a permission to be able join the server<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `hidden` [Boolean] (Optional): Hide the server from server list commands like `/server`<br>
+&nbsp; &nbsp; `<Server Name>` **[Object]**: The name of this group of settings is the name of your server<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `display` **[String]** (Optional): Set the display name for the server<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `group` **[String List]** (Optional): Set what groups the server is in (Creates new groups when needed)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `motd` **[Colored String]**: Set the MOTD of the server<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `address` **[Socket Address]**: Tell BungeeCord how to connect to the server<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `restricted` **[Boolean]**: Require players to have a permission to be able join the server<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `hidden` **[Boolean]** (Optional): Hide the server from server list commands like `/server`<br>
 <br>
 ### ~/SubServers/config.yml (Global Configuration)
 This is the main configuration file for the SubServers platform. Other add-ons use settings in this configuration in addition to their own to work properly.
@@ -129,42 +129,42 @@ Servers:
     - 'OtherServer'
     Hidden: false
 ```
-`Settings` [Object]: Settings for the SubServers.Bungee add-on<br>
-&nbsp; &nbsp; `Version` [Version] (System): Configuration version<br>
-&nbsp; &nbsp; `Log-Creator` [Boolean]: Whether SubCreator should log the output of it's build scripts to console<br>
-&nbsp; &nbsp; `Override-Bungee-Commands` [Boolean] (Optional): Whether SubCreator should log the output of it's build scripts to console<br>
-&nbsp; &nbsp; `SubData` [Object]: Settings for the SubData Server<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Address` [Socket Address]: Address for SubData to listen on (`0.0.0.0` to listen on all addresses)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Password` [String]: Password required for incoming connections<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` [Enum Value]: Set which cipher to use for encrypting SubData traffic<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Allowed-Connections` [Address List]: Whitelist addresses SubServers doesn't know. Integers in each address may be replaced with the wildcard `%` to match any number. (example: '192.168.0.%')<br>
+`Settings` **[Object]**: Settings for the SubServers.Bungee add-on<br>
+&nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
+&nbsp; &nbsp; `Log-Creator` **[Boolean]**: Whether SubCreator should log the output of it's build scripts to console<br>
+&nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]** (Optional): Whether SubCreator should log the output of it's build scripts to console<br>
+&nbsp; &nbsp; `SubData` **[Object]**: Settings for the SubData Server<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: Address for SubData to listen on (`0.0.0.0` to listen on all addresses)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: Password required for incoming connections<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Allowed-Connections` **[Address List]**: Whitelist addresses SubServers doesn't know. Integers in each address may be replaced with the wildcard `%` to match any number. (example: '192.168.0.%')<br>
 <br>
-`Hosts` [Object]: Settings for each Host<br>
-&nbsp; &nbsp; `<Host Name>` [Object]: The name of this group of settings is the name of the host<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Enabled` [Boolean]: Whether this host is enabled<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Display` [String] (Optional): Set the display name for of host<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Driver` [Enum Value]: Set which driver this host should use<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Address` [Address]: The address of this host. All subservers on this host will use this address.<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Directory` [File Path]: Path to where the servers will be saved on the machine<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` [File Path] (Windows Only): Path to the install location of Git Bash. This value can include system variables. (example: `%ProgramFiles%/Git`)<br>
+`Hosts` **[Object]**: Settings for each Host<br>
+&nbsp; &nbsp; `<Host Name>` **[Object]**: The name of this group of settings is the name of the host<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Enabled` **[Boolean]**: Whether this host is enabled<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Display` **[String]** (Optional): Set the display name for of host<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Driver` **[Enum Value]**: Set which driver this host should use<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Address]**: The address of this host. All subservers on this host will use this address.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: Path to where the servers will be saved on the machine<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` **[File Path]** (Windows Only): Path to the install location of Git Bash. This value can include system variables. (example: `%ProgramFiles%/Git`)<br>
 <br>
-`Servers` [Object]: Settings for each SubServer<br>
-&nbsp; &nbsp; `<Server Name>` [String]: The name of this group of settings is the name of your subserver<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Enabled` [Boolean]: Whether this subserver is enabled<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Display` [String] (Optional): Set the display name of this subserver<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Host` [Enum Value]: Set which host this subserver belongs to<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Group` [String List] (Optional): Set what groups the subserver is in (Creates new groups when needed)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Port` [Integer]: Set the port number to connect to this subserver with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Motd` [Colored String]: Set the MOTD of the subserver<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Log` [Boolean]: Whether this subserver should log to console<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Directory` [File Path]: The path to the server directory relative to the path set by the host<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Executable` [File Path/String]: A command to execute or a path to an executable script to execute relative to the directory set by the subserver<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Stop-Command` [String]: A command that will shutdown the server program<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Run-On-Launch` [Boolean]: Whether this subserver will start as soon as it's loaded<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Auto-Restart` [Boolean]: Whether this subserver should restart on an unexpected shutdown<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Restricted` [Boolean]: Require players to have a permission to be able join the subserver<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Incompatible` [Enum Value List] (Optional): List of subservers that cannot be run at the same time as this one<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Hidden` [Boolean] (Optional): Hide the server from subserver list commands like `/server`<br>
+`Servers` **[Object]**: Settings for each SubServer<br>
+&nbsp; &nbsp; `<Server Name>` **[String]**: The name of this group of settings is the name of your subserver<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Enabled` **[Boolean]**: Whether this subserver is enabled<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Display` **[String]** (Optional): Set the display name of this subserver<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Host` **[Enum Value]**: Set which host this subserver belongs to<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Group` **[String List]** (Optional): Set what groups the subserver is in (Creates new groups when needed)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Port` **[Integer]**: Set the port number to connect to this subserver with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Motd` **[Colored String]**: Set the MOTD of the subserver<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Log` **[Boolean]**: Whether this subserver should log to console<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: The path to the server directory relative to the path set by the host<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Executable` **[File Path/String]**: A command to execute or a path to an executable script to execute relative to the directory set by the subserver<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Stop-Command` **[String]**: A command that will shutdown the server program<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Run-On-Launch` **[Boolean]**: Whether this subserver will start as soon as it's loaded<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Auto-Restart` **[Boolean]**: Whether this subserver should restart on an unexpected shutdown<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Restricted` **[Boolean]**: Require players to have a permission to be able join the subserver<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Incompatible` **[Enum Value List]** (Optional): List of subservers that cannot be run at the same time as this one<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Hidden` **[Boolean]** (Optional): Hide the server from subserver list commands like `/server`<br>
 <br>
 ### ~/SubServers/lang.yml (Global Language File)
 This a language file containing all messages that are visible to players. It is updated quite frequently and is pretty self explanatory in it's structure. Everything in the `Lang` object is a Colored String that you may change as needed.<br>
@@ -186,16 +186,16 @@ Settings:
     Password: 'default'
     Encryption: 'AES'
 ```
-`Settings` [Object]: Settings for the SubServers.Host add-on<br>
-&nbsp; &nbsp; `Version` [Version] (System): Configuration version<br>
-&nbsp; &nbsp; `Console-Log` [Boolean]: Whether SubCreator/SubServers should log to the SubServers.Host console<br>
-&nbsp; &nbsp; `Network-Log` [Boolean]: Whether SubCreator/SubServers should send log messages to SubServers.Bungee<br>
-&nbsp; &nbsp; `Server-Bind` [Address]: Local address for servers created by SubCreator to bind to<br>
-&nbsp; &nbsp; `SubData` [Object]: Settings to connect to SubData with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Name` [Enum Value]: The name of the Host as defined in the global configuration. Additionally, the host specified needs to be equipped with a driver that can handle a SubData connection. (like the `NETWORK` driver)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Address` [Socket Address]: The address to connect to the SubData Server with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Password` [String]: The password to login with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` [Enum Value]: Set which cipher to use for encrypting SubData traffic (Must match the one the server uses)<br>
+`Settings` **[Object]**: Settings for the SubServers.Host add-on<br>
+&nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
+&nbsp; &nbsp; `Console-Log` **[Boolean]**: Whether SubCreator/SubServers should log to the SubServers.Host console<br>
+&nbsp; &nbsp; `Network-Log` **[Boolean]**: Whether SubCreator/SubServers should send log messages to SubServers.Bungee<br>
+&nbsp; &nbsp; `Server-Bind` **[Address]**: Local address for servers created by SubCreator to bind to<br>
+&nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Name` **[Enum Value]**: The name of the Host as defined in the global configuration. Additionally, the host specified needs to be equipped with a driver that can handle a SubData connection. (like the `NETWORK` driver)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: The password to login with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic (Must match the one the server uses)<br>
 <br>
 ## SubServers.Sync
 ### ~/SubServers/sync.yml
@@ -216,21 +216,21 @@ Sync:
   Player-Limit: false
   Server-Priorities: true
 ```
-`Settings` [Object]: Settings for the SubServers.Sync add-on<br>
-&nbsp; &nbsp; `Version` [Version] (System): Configuration version<br>
-&nbsp; &nbsp; `Override-Bungee-Commands` [Boolean] (Optional): Whether SubCreator should log the output of it's build scripts to console<br>
-&nbsp; &nbsp; `SubData` [Object]: Settings to connect to SubData with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Name` [String] (Optional): The name that this proxy will be registered with. If this value is not present it will use the one from the RedisBungee configuration. If RedisBungee is not present then it will use a randomly generated UUID.<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Address` [Socket Address]: The address to connect to the SubData Server with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Password` [String]: The password to login with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` [Enum Value]: Set which cipher to use for encrypting SubData traffic (Must match the one the server uses)<br>
+`Settings` **[Object]**: Settings for the SubServers.Sync add-on<br>
+&nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
+&nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]** (Optional): Whether SubCreator should log the output of it's build scripts to console<br>
+&nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Name` **[String]** (Optional): The name that this proxy will be registered with. If this value is not present it will use the one from the RedisBungee configuration. If RedisBungee is not present then it will use a randomly generated UUID.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: The password to login with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic (Must match the one the server uses)<br>
 <br>
-`Sync` [Object] (Optional): Additional options to be synced from SubServers.Bungee<br>
-&nbsp; &nbsp; `Disabled-Commands` [Boolean] (Optional): Sync `disabled_commands` from BungeeCord's config<br>
-&nbsp; &nbsp; `Forced-Hosts` [Boolean] (Optional): Sync `forced_hosts` from BungeeCord's config<br>
-&nbsp; &nbsp; `Motd` [Boolean] (Optional): Sync `motd` from BungeeCord's config<br>
-&nbsp; &nbsp; `Player-Limit` [Boolean] (Optional): Sync `player_limit` and `max_players` from BungeeCord's config<br>
-&nbsp; &nbsp; `Server-Priorities` [Boolean] (Optional): Sync `priorities` from BungeeCord's config<br>
+`Sync` **[Object]** (Optional): Additional options to be synced from SubServers.Bungee<br>
+&nbsp; &nbsp; `Disabled-Commands` **[Boolean]** (Optional): Sync `disabled_commands` from BungeeCord's config<br>
+&nbsp; &nbsp; `Forced-Hosts` **[Boolean]** (Optional): Sync `forced_hosts` from BungeeCord's config<br>
+&nbsp; &nbsp; `Motd` **[Boolean]** (Optional): Sync `motd` from BungeeCord's config<br>
+&nbsp; &nbsp; `Player-Limit` **[Boolean]** (Optional): Sync `player_limit` and `max_players` from BungeeCord's config<br>
+&nbsp; &nbsp; `Server-Priorities` **[Boolean]** (Optional): Sync `priorities` from BungeeCord's config<br>
 <br>
 ## SubServers.Client
 ### <Plugin Directory>/config.yml
@@ -246,13 +246,13 @@ Settings:
     Password: 'default'
     Encryption: 'AES'
 ```
-`Settings` [Object]: Settings for the SubServers.Client plugin<br>
-&nbsp; &nbsp; `Version` [Version] (System): Configuration version<br>
-&nbsp; &nbsp; `Ingame-Access` [Boolean]: Whether the interface and commands will be available (toggle API-only mode)<br>
-&nbsp; &nbsp; `Show-Addresses` [Boolean]: Toggle server addresses' visibility in the interface<br>
-&nbsp; &nbsp; `Use-Title-Messages` [Boolean]: Toggle the use of title messages in the interface<br>
-&nbsp; &nbsp; `SubData` [Object]: Settings to connect to SubData with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Name` [Enum Value] (Optional): The name of the Server as defined in the global or bungee configuration. When this value is not present the server will try to guess which server this connection belongs to using it's address and port number. If this fails, this value becomes required.<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Address` [Socket Address]: The address to connect to the SubData Server with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Password` [String]: The password to login with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` [Enum Value]: Set which cipher to use for encrypting SubData traffic (Must match the one the server uses)<br>
+`Settings` **[Object]**: Settings for the SubServers.Client plugin<br>
+&nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
+&nbsp; &nbsp; `Ingame-Access` **[Boolean]**: Whether the interface and commands will be available (toggle API-only mode)<br>
+&nbsp; &nbsp; `Show-Addresses` **[Boolean]**: Toggle server addresses' visibility in the interface<br>
+&nbsp; &nbsp; `Use-Title-Messages` **[Boolean]**: Toggle the use of title messages in the interface<br>
+&nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Name` **[Enum Value]** (Optional): The name of the Server as defined in the global or bungee configuration. When this value is not present the server will try to guess which server this connection belongs to using it's address and port number. If this fails, this value becomes required.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: The password to login with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic (Must match the one the server uses)<br>
