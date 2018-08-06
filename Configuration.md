@@ -20,24 +20,8 @@ The text in parenthesis is the modifier of the value. The following modifiers ar
 <br>
 ## SubServers.Bungee
 ### ~/config.yml (Bungee Configuration)
-This is the main configuration file for BungeeCord itself. For values not added by SubServers, please refer to the [BungeeCord configuration documentation.](https://www.spigotmc.org/wiki/bungeecord-configuration-guide/)
+This is the main configuration file for BungeeCord itself. For values not added or modified by SubServers, please refer to the [BungeeCord configuration documentation.](https://www.spigotmc.org/wiki/bungeecord-configuration-guide/)
 ```
-player_limit: -1
-ip_forward: true
-permissions:
-  default:
-  - bungeecord.command.server
-  - bungeecord.command.list
-  admin:
-  - bungeecord.command.find
-  - bungeecord.command.alert
-  - bungeecord.command.send
-  - bungeecord.command.end
-  - bungeecord.command.ip
-  - bungeecord.command.reload
-timeout: 30000
-log_commands: false
-online_mode: true
 servers:
   Lobby:
     display: 'TheHub'
@@ -47,36 +31,8 @@ servers:
     address: localhost:25565
     restricted: false
     hidden: false
-listeners:
-- query_port: 25564
-  motd: '&1Another Bungee server'
-  priorities:
-  - Lobby
-  bind_local_address: true
-  tab_list: GLOBAL_PING
-  query_enabled: false
-  host: 0.0.0.0:25565
-  forced_hosts:
-    pvp.md-5.net: pvp
-  max_players: 1
-  tab_size: 60
-  ping_passthrough: false
-  force_default_server: false
-  proxy_protocol: false
-disabled_commands:
-- disabledcommandhere
-network_compression_threshold: 256
-groups:
-  md_5:
-  - admin
-connection_throttle: 4000
-stats: f2876aa6-74d2-468c-90ee-1377111f1c9f
-forge_support: false
 ```
-`servers` **[Object]**: Settings for each Server<br>
-It is required that you have at least one server defined here for BungeeCord to start. Note that servers defined here may be overridden by SubServers with the same name. When this happens, the configuration options for the SubServer will overwrite the options saved here; making the content of these values redundant.<br>
-<br>
-Children nodes:<br>
+`servers` **[Object]**: Settings for each Server. It is required that you have at least one server defined here for BungeeCord to start. Note that servers defined here may be overridden by SubServers with the same name. When this happens, the configuration options for the SubServer will overwrite the options saved here; making the content of these values redundant.<br>
 &nbsp; &nbsp; `<Server Name>` **[Object]**: The name of this group of settings is the name of your server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `display` **[String]** (Optional): Set the display name for the server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `group` **[String List]** (Optional): Set what groups the server is in (Creates new groups when needed)<br>
@@ -99,7 +55,18 @@ Settings:
     Allowed-Connections:
     - '192.168.0.6'
     - '192.168.1.%'
-
+```
+`Settings` **[Object]**: Settings for the SubServers.Bungee add-on<br>
+&nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
+&nbsp; &nbsp; `Log-Creator` **[Boolean]**: Whether SubCreator should log the output of it's build scripts to console<br>
+&nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]** (Optional): Whether SubCreator should log the output of it's build scripts to console<br>
+&nbsp; &nbsp; `SubData` **[Object]**: Settings for the SubData Server<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: Address for SubData to listen on (`0.0.0.0` to listen on all addresses)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: Password required for incoming connections<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Allowed-Connections` **[Address List]**: Whitelist addresses SubServers doesn't know. Integers in each address may be replaced with the wildcard `%` to match any number. (example: '192.168.0.%')<br>
+<br>
+```
 Hosts:
   '~':
     Enabled: true
@@ -108,7 +75,17 @@ Hosts:
     Address: '127.0.0.1'
     Directory: './SubServers/Servers'
     Git-Bash: '%ProgramFiles%\Git'
-
+```
+`Hosts` **[Object]**: Settings for each Host<br>
+&nbsp; &nbsp; `<Host Name>` **[Object]**: The name of this group of settings is the name of the host<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Enabled` **[Boolean]**: Whether this host is enabled<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Display` **[String]** (Optional): Set the display name for of host<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Driver` **[Enum Value]**: Set which driver this host should use<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Address]**: The address of this host. All subservers on this host will use this address.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: Path to where the servers will be saved on the machine<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` **[File Path]** (Windows Only): Path to the install location of Git Bash. This value can include system variables. (example: `%ProgramFiles%/Git`)<br>
+<br>
+```
 Servers:
   'Example':
     Enabled: false
@@ -129,25 +106,6 @@ Servers:
     - 'OtherServer'
     Hidden: false
 ```
-`Settings` **[Object]**: Settings for the SubServers.Bungee add-on<br>
-&nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
-&nbsp; &nbsp; `Log-Creator` **[Boolean]**: Whether SubCreator should log the output of it's build scripts to console<br>
-&nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]** (Optional): Whether SubCreator should log the output of it's build scripts to console<br>
-&nbsp; &nbsp; `SubData` **[Object]**: Settings for the SubData Server<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: Address for SubData to listen on (`0.0.0.0` to listen on all addresses)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: Password required for incoming connections<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Allowed-Connections` **[Address List]**: Whitelist addresses SubServers doesn't know. Integers in each address may be replaced with the wildcard `%` to match any number. (example: '192.168.0.%')<br>
-<br>
-`Hosts` **[Object]**: Settings for each Host<br>
-&nbsp; &nbsp; `<Host Name>` **[Object]**: The name of this group of settings is the name of the host<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Enabled` **[Boolean]**: Whether this host is enabled<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Display` **[String]** (Optional): Set the display name for of host<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Driver` **[Enum Value]**: Set which driver this host should use<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Address]**: The address of this host. All subservers on this host will use this address.<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: Path to where the servers will be saved on the machine<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` **[File Path]** (Windows Only): Path to the install location of Git Bash. This value can include system variables. (example: `%ProgramFiles%/Git`)<br>
-<br>
 `Servers` **[Object]**: Settings for each SubServer<br>
 &nbsp; &nbsp; `<Server Name>` **[String]**: The name of this group of settings is the name of your subserver<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Enabled` **[Boolean]**: Whether this subserver is enabled<br>
@@ -208,13 +166,6 @@ Settings:
     Address: '127.0.0.1:4391'
     Password: 'default'
     Encryption: 'AES'
-
-Sync:
-  Disabled-Commands: false
-  Forced-Hosts: true
-  MOTD: false
-  Player-Limit: false
-  Server-Priorities: true
 ```
 `Settings` **[Object]**: Settings for the SubServers.Sync add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
@@ -225,6 +176,14 @@ Sync:
 &nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: The password to login with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic (Must match the one the server uses)<br>
 <br>
+```
+Sync:
+  Disabled-Commands: false
+  Forced-Hosts: true
+  MOTD: false
+  Player-Limit: false
+  Server-Priorities: true
+```
 `Sync` **[Object]** (Optional): Additional options to be synced from SubServers.Bungee<br>
 &nbsp; &nbsp; `Disabled-Commands` **[Boolean]** (Optional): Sync `disabled_commands` from BungeeCord's config<br>
 &nbsp; &nbsp; `Forced-Hosts` **[Boolean]** (Optional): Sync `forced_hosts` from BungeeCord's config<br>
