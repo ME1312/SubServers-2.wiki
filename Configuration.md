@@ -7,6 +7,7 @@ The text in square brackets represents the type of value expected. The word `Lis
 `Colored String` - A String that parses color codes (`'&b&lHello There!'`)<br>
 `Enum Value` - A String value that matches one from a predefined set<br>
 `File Path` - A String value representing a file path. Relative paths begin from the working directory (`~`) unless otherwise specified.
+`Integer` - A number value
 `Object` - A group containing other settings<br>
 `Socket Address` - A String containing an IPv4 address and port number seperated by a colon (`'127.0.0.1:25565'`)<br>
 `String` - A text value (`'Hello There!'`)<br>
