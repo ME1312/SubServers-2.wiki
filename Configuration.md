@@ -192,7 +192,7 @@ Sync:
 &nbsp; &nbsp; `Server-Priorities` **[Boolean]** (Optional): Sync `priorities` from BungeeCord's config<br>
 <br>
 ## SubServers.Client
-### <Plugin Directory>/config.yml
+### &lt;Plugin Directory&gt;/config.yml
 This configuration remains the same on all server platforms for ease of use.
 ```
 Settings:
