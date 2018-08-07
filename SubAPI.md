@@ -13,12 +13,14 @@ You may want to use Maven to handle the SubAPI dependency for you. If so, here's
     <dependency>
         <groupId>net.ME1312.SubServers</groupId>
         <artifactId>SubServers.Bungee</artifactId>
-        <version>18w30a</version>
+        <version>00w00a</version>
     </dependency>
 </dependencies>
 ```
 `artifactId` can be replaced with any of the SubData editions you see on this page.<br>
-`version` can be replaced with the build version of your choice. See the [Jenkins page](https://src.me1312.net/jenkins/job/SubServers%20Platform) for a version list.<br>
+`version` can be replaced with the [build version](https://src.me1312.net/jenkins/job/SubServers%20Platform/) of your choice.
+<br>
+[![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fsrc.me1312.net%2Fmaven%2Fnet%2FME1312%2FSubServers%2FSubServers.Bungee%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://src.me1312.net/jenkins/job/SubServers%20Platform/)<br>
 
 ### Using SubAPI as a Soft Dependancy
 A "Soft Dependancy" is where your plugin will use SubServers, but it is not required for your plugin to function properly.
