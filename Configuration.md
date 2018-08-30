@@ -64,7 +64,12 @@ Settings:
 &nbsp; &nbsp; `SubData` **[Object]**: Settings for the SubData Server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: Address for SubData to listen on (`0.0.0.0` to listen on all addresses)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: Password required for incoming connections<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic. Valid values include, but are not limited to:<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** NONE (disables encryption)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES (alias for AES-128, default)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES-128<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES-192<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES-256<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Allowed-Connections` **[Address List]**: Whitelist addresses SubServers doesn't know. Integers in each address may be replaced with the wildcard `%` to match any number. (example: '192.168.0.%')<br>
 <br>
 ```
@@ -81,7 +86,9 @@ Hosts:
 &nbsp; &nbsp; `<Host Name>` **[Object]**: The name of this group of settings is the name of the host<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Enabled` **[Boolean]**: Whether this host is enabled<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Display` **[String]** (Optional): Set the display name for of host<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Driver` **[Enum Value]**: Set which driver this host should use<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Driver` **[Enum Value]**: Set which driver this host should use. Valid values include, but are not limited to:<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** BUILT-IN (servers will be hosted on the same machine)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** NETWORK (for use with SubServers.Host)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Address]**: The address of this host. All subservers on this host will use this address.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: Path to where the servers will be saved on the machine<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` **[File Path]** (Windows Only): Path to the install location of Git Bash. This value can include system variables. (example: `%ProgramFiles%/Git`)<br>
@@ -100,8 +107,8 @@ Servers:
     Directory: './Example'
     Executable: 'java -Djline.terminal=jline.UnsupportedTerminal -jar Spigot.jar'
     Stop-Command: 'stop'
+    Stop-Action: 'NONE'
     Run-On-Launch: false
-    Auto-Restart: false
     Restricted: false
     Incompatible:
     - 'OtherServer'
@@ -119,8 +126,12 @@ Servers:
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: The path to the server directory relative to the path set by the host<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Executable` **[File Path/String]**: A command to execute or a path to an executable script to execute relative to the directory set by the subserver<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Stop-Command` **[String]**: A command that will shutdown the server program<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Stop-Action` **[Enum Value]**: Set what should happen after the server stops. Valid values:<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** NONE (do nothing on stop)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** RESTART (restart if it stopped unexpectedly)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** REMOVE_SERVER (remove the server on stop)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** DELETE_SERVER (delete the server on stop)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Run-On-Launch` **[Boolean]**: Whether this subserver will start as soon as it's loaded<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Auto-Restart` **[Boolean]**: Whether this subserver should restart on an unexpected shutdown<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Restricted` **[Boolean]**: Require players to have a permission to be able join the subserver<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Incompatible` **[Enum Value List]** (Optional): List of subservers that cannot be run at the same time as this one<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Hidden` **[Boolean]** (Optional): Hide the server from subserver list commands like `/server`<br>
