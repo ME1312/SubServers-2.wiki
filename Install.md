@@ -33,21 +33,23 @@ This is an extra set of steps you may need to do if SubServers.Bungee cannot fin
 ## SubServers.Host
 This installation can be confusing to those who are not tech savvy, so a [video version of these instructions is available here.](https://www.youtube.com/watch?v=CFuiMgN--yM)
 
-1. Download your favorite commit of SubServers.Host ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
-2. Put it in it's own folder
-3. Start SubServers.Host (it should give you an error)
-4. If your on a different network than SubServers.Bungee:<br>
-  4.1. Port forward the SubData Direct port (default `4391`).<br>
-  4.2. Port forward a range of ports to use with servers hosted by SubServers.Host
-5. Open config.yml for SubServers.Bungee
-6. Copy and Paste the default host config to add another host (optional)
-7. Change `Driver` to `NETWORK`
-8. Change `Address` to the address of where SubServers.Host will be
-9. Open config.yml for SubServers.Host
-10. Enter your SubData Direct info<br>
-  10.1. Change `Settings > SubData > Name` to whatever you named this host in SubServers.Bungee's config.yml
-11. You can now startup your host
-12. All SubServers.Host commands can be accessed in console by using `/help`
+1. Download GalaxiEngine ([Link](https://github.com/ME1312/GalaxiEngine/releases))
+2. Name it `GalaxiEngine.jar` (case-sensitive)
+3. Download your favorite commit of SubServers.Host ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+4. Put it in it's own folder
+5. Start SubServers.Host (it should give you an error)
+6. If your on a different network than SubServers.Bungee:<br>
+  6.1. Port forward the SubData Direct port (default `4391`).<br>
+  6.2. Port forward a range of ports to use with servers hosted by SubServers.Host
+7. Open config.yml for SubServers.Bungee
+8. Copy and Paste the default host config to add another host (optional)
+9. Change `Driver` to `NETWORK`
+10. Change `Address` to the address of where SubServers.Host will be
+11. Open config.yml for SubServers.Host
+12. Enter your SubData Direct info<br>
+  12.1. Change `Settings > SubData > Name` to whatever you named this host in SubServers.Bungee's config.yml
+13. You can now startup your host
+14. All SubServers.Host commands can be accessed in console by using `/help`
 
 ## SubServers.Sync
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
