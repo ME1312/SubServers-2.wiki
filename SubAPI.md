@@ -94,6 +94,15 @@ Like SubServers.Bungee, SubAPI methods can be accessed using the method `SubAPI.
 This will show how to use SubAPI for SubServers.Host. For more detailed information visit this page:<br>
 [https://src.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Host/](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Host/)
 
+### GalaxiEngine
+GalaxiEngine is the backend that drives SubServers.Host as a standalone application. It provides most of the basic API methods you've come to expect, for example:
+* A Plugin Manager
+* An Event API
+* Configuration APIs
+* A Task Scheduler API
+
+So, you're going to have to import it to have SubServers.Host load your plugins. [Maven details](https://github.com/ME1312/GalaxiEngine/wiki/Usage#galaxi-via-maven)
+
 ### Creating your plugin
 Plugin structure is pretty simple, all you need is a main class annotated with `@Plugin`:
 ```
@@ -119,4 +128,4 @@ So, what happens here is:<br>
 2. You're listening to `GalaxiStartEvent` and `GalaxiStopEvent` to enable and disable your plugin respectively.<br>
 
 ### Using SubAPI for Hosts
-Like the other editions, most of Base-API can be accessed through the method `SubAPI.getInstance()` or through events, however the SubServers part of the API of the code more closely resembles the API for [SubServers.Client](#subserverssync--subserversclient) (being SubData packet based). Info about your plugin if needed can be retrieved through the events.
+Most of SubAPI of the code more closely resembles the API for [SubServers.Client](#subserverssync--subserversclient) (being SubData packet based). To access GalaxiAPI, call to `Galaxi.getInstance()`.
