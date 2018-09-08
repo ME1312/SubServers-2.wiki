@@ -36,7 +36,7 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 1. Download GalaxiEngine ([Link](https://github.com/ME1312/GalaxiEngine/releases))
 2. Name it `GalaxiEngine.jar` (case-sensitive)
 3. Download your favorite commit of SubServers.Host ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
-4. Put it in it's own folder
+4. Put them both in a folder together
 5. Start SubServers.Host (it should give you an error)
 6. If your on a different network than SubServers.Bungee:<br>
   6.1. Port forward the SubData Direct port (default `4391`).<br>
