@@ -51,6 +51,14 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 13. You can now startup your host
 14. All SubServers.Host commands can be accessed in console by using `/help`
 
+### Patching in GalaxiEngine
+This is an extra set of steps you may need to do if SubServers.Host cannot find GalaxiEngine.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
+1. For Windows users, put the path to your JDK in your PATH variable. ([Click Here](https://www.youtube.com/watch?v=OpOTVwETq74) for a tutorial)
+2. Download SubServers.Patcher ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+3. Open Bash in this folder and run this command: `sh SubServers.Patcher.sh GalaxiEngine.jar SubServers.Host.jar`
+4. Once finished, you should be able to use the SubServers.Patched.jar on it's own
+
+
 ## SubServers.Sync
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
 2. Name it `BungeeCord.jar` (case-sensitive)
