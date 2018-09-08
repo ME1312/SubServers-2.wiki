@@ -26,8 +26,8 @@ The main SubServers 2 add-on is known as SubServers.Bungee. If you came from tha
 ### Patching in BungeeCord
 This is an extra set of steps you may need to do if SubServers.Bungee cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
 1. For Windows users, put the path to your JDK in your PATH variable. ([Click Here](https://www.youtube.com/watch?v=OpOTVwETq74) for a tutorial)
-2. Download SubServers.Bungee.Patcher ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
-3. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
+2. Download SubServers.Patcher ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+3. Open Bash in this folder and run this command: `sh SubServers.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
 4. Once finished, you should be able to use the SubServers.Patched.jar on it's own
 
 ## SubServers.Host
@@ -62,8 +62,8 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 ### Patching in BungeeCord
 This is an extra set of steps you may need to do if SubServers.Sync cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
 1. For Windows users, put the path to your JDK in your PATH variable. ([Click Here](https://www.youtube.com/watch?v=OpOTVwETq74) for a tutorial)
-2. Download SubServers.Bungee.Patcher ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
-3. Open Bash in this folder and run this command: `sh SubServers.Bungee.Patcher.sh BungeeCord.jar SubServers.Sync.jar`
+2. Download SubServers.Patcher ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+3. Open Bash in this folder and run this command: `sh SubServers.Patcher.sh BungeeCord.jar SubServers.Sync.jar`
 4. Once finished, you should be able to use the SubServers.Patched.jar on it's own
 
 ## SubServers.Client
