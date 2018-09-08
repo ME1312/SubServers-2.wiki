@@ -95,7 +95,7 @@ This will show how to use SubAPI for SubServers.Host. For more detailed informat
 [https://src.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Host/](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Host/)
 
 ### GalaxiAPI
-GalaxiEngine is the backend that drives SubServers.Host as a standalone application. It provides most of the basic API methods you've come to expect, for example:
+[GalaxiEngine](https://github.com/ME1312/GalaxiEngine) is the backend that drives SubServers.Host as a standalone application. It provides most of the basic API methods you've come to expect, for example:
 * A Plugin Manager
 * An Event API
 * Configuration APIs
