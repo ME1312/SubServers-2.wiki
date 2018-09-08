@@ -105,7 +105,7 @@ import net.ME1312.SubServers.Host.API.Event.SubEnableEvent;
 import net.ME1312.SubServers.Host.API.SubPlugin;
 import net.ME1312.SubServers.Host.Library.Event.EventHandler;
 
-@SubPlugin(name = "ExamplePlugin", version = "1.0a", authors = "ME1312")
+@SubPlugin(name = "ExamplePlugin", version = "1.0.0a", authors = "ME1312")
 public class ExamplePlugin {
     @EventHandler
     public void onEnable(SubEnableEvent event) {
