@@ -95,31 +95,28 @@ This will show how to use SubAPI for SubServers.Host. For more detailed informat
 [https://src.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Host/](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Host/)
 
 ### Creating your plugin
-To use SubAPI here, you must create a SubPlugin. This section will detail how this is done, step by step.
-
-__Plugin Main Class:__<br>
-Making your main class is pretty easy. It's even added as a Listener automatically.
+Plugin structure is pretty simple, all you need is a main class annotated with `@Plugin`:
 ```
-import net.ME1312.SubServers.Host.API.Event.SubDisableEvent;
-import net.ME1312.SubServers.Host.API.Event.SubEnableEvent;
-import net.ME1312.SubServers.Host.API.SubPlugin;
-import net.ME1312.SubServers.Host.Library.Event.EventHandler;
+import net.ME1312.Galaxi.Event.GalaxiStartEvent;
+import net.ME1312.Galaxi.Event.GalaxiStopEvent;
+import net.ME1312.Galaxi.Plugin.Plugin;
+import net.ME1312.Galaxi.Library.Event.EventHandler;
 
 @SubPlugin(name = "ExamplePlugin", version = "1.0.0a", authors = "ME1312")
 public class ExamplePlugin {
     @EventHandler
-    public void onEnable(SubEnableEvent event) {
+    public void onEnable(GalaxiStartEvent event) {
         // Write enable code here
     }
     @EventHandler
-    public void onDisable(SubDisableEvent event) {
+    public void onDisable(GalaxiStopEvent event) {
         // Write disable code here
     }
 }
 ```
 So, what happens here is:<br>
-1. You've given SubAPI info about your plugin through `@SubPlugin`<br>
-2. You're listening to `SubEnableEvent` and `SubDisableEvent` to enable and disable your plugin respectively.<br>
+1. You've given GalaxiEngine info about your plugin through `@Plugin`<br>
+2. You're listening to `GalaxiStartEvent` and `GalaxiStopEvent` to enable and disable your plugin respectively.<br>
 
 ### Using SubAPI for Hosts
 Like the other editions, most of Base-API can be accessed through the method `SubAPI.getInstance()` or through events, however the SubServers part of the API of the code more closely resembles the API for [SubServers.Client](#subserverssync--subserversclient) (being SubData packet based). Info about your plugin if needed can be retrieved through the events.
