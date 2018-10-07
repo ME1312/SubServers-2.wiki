@@ -49,6 +49,10 @@ Settings:
   Version: '2.11.2a+'
   Log-Creator: true
   Override-Bungee-Commands: true
+  UPnP:
+    Forward-Proxy: true
+    Forward-SubData: false
+    Forward-Servers: false
   SubData:
     Address: '0.0.0.0:4391'
     Password: 'default'
@@ -61,6 +65,10 @@ Settings:
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
 &nbsp; &nbsp; `Log-Creator` **[Boolean]**: Whether SubCreator should log the output of it's build scripts to console<br>
 &nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]** (Optional): Whether the default BungeeCord commands should be overridden by SubServers code<br>
+&nbsp; &nbsp; `UPnP` **[Object]**: Automatic Port Forwarding Options<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Forward-Proxy` **[Boolean]**: Whether or not to forward the proxy's listeners<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Forward-SubData` **[Boolean]**: Whether or not to forward SubData<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Forward-Servers` **[Boolean]**: Whether or not to forward the SubServers<br>
 &nbsp; &nbsp; `SubData` **[Object]**: Settings for the SubData Server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: Address for SubData to listen on (`0.0.0.0` to listen on all addresses)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: Password required for incoming connections<br>
@@ -150,6 +158,8 @@ Settings:
   Console-Log: true
   Network-Log: true
   Server-Bind: '127.0.0.1'
+  UPnP:
+    Forward-Servers: false
   SubData:
     Name: 'ExampleHost'
     Address: '192.168.0.2:4391'
@@ -161,6 +171,8 @@ Settings:
 &nbsp; &nbsp; `Console-Log` **[Boolean]**: Whether SubCreator/SubServers should log to the SubServers.Host console<br>
 &nbsp; &nbsp; `Network-Log` **[Boolean]**: Whether SubCreator/SubServers should send log messages to SubServers.Bungee<br>
 &nbsp; &nbsp; `Server-Bind` **[Address]**: Local address for servers created by SubCreator to bind to<br>
+&nbsp; &nbsp; `UPnP` **[Object]**: Automatic Port Forwarding Options<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Forward-Servers` **[Boolean]**: Whether or not to forward the SubServers<br>
 &nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Name` **[Enum Value]**: The name of the Host as defined in the global configuration. Additionally, the host specified needs to be equipped with a driver that can handle a SubData connection. (like the `NETWORK` driver)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
@@ -173,6 +185,8 @@ Settings:
 Settings:
   Version: '2.11.2a+'
   Override-Bungee-Commands: true
+  UPnP:
+    Forward-Proxy: true
   SubData:
     Name: `ExampleProxy`
     Address: '127.0.0.1:4391'
@@ -182,6 +196,8 @@ Settings:
 `Settings` **[Object]**: Settings for the SubServers.Sync add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
 &nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]** (Optional): Whether the default BungeeCord commands should be overridden by SubServers code<br>
+&nbsp; &nbsp; `UPnP` **[Object]**: Automatic Port Forwarding Options<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Forward-Proxy` **[Boolean]**: Whether or not to forward the proxy's listeners<br>
 &nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Name` **[String]** (Optional): The name that this proxy will be registered with. If this value is not present it will use the one from the RedisBungee configuration. If RedisBungee is not present then it will use a randomly generated UUID.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
