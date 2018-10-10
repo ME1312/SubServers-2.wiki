@@ -8,6 +8,7 @@ The text in square brackets represents the type of value expected. The word `Lis
 `Enum Value` - A String value that matches one from a predefined set<br>
 `File Path` - A String value representing a file path. Relative paths begin from the working directory (`~`) unless otherwise specified.<br>
 `Integer` - A number value<br>
+`Integer Range` - Two Integers representing any number between them seperated by a dash (`25500-25559`)<br>
 `Object` - A group containing other settings<br>
 `Socket Address` - A String containing an IPv4 address and port number seperated by a colon (`'127.0.0.1:25565'`)<br>
 `String` - A text value (`'Hello There!'`)<br>
@@ -87,6 +88,7 @@ Hosts:
     Display: 'Default'
     Driver: 'BUILT-IN'
     Address: '127.0.0.1'
+    Port-Range: 25500-25559
     Directory: './SubServers/Servers'
     Git-Bash: '%ProgramFiles%\Git'
 ```
@@ -98,6 +100,7 @@ Hosts:
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** BUILT-IN (servers will be hosted on the same machine)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** NETWORK (for use with SubServers.Host)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Address]**: The address of this host. All subservers on this host will use this address.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Port-Range` **[Integer Range]**: A range of ports to be auto selected from when no port number is supplied to SubCreator<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: Path to where the servers will be saved on the machine<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` **[File Path]** (Windows Only): Path to the install location of Git Bash. This value can include system variables. (example: `%ProgramFiles%/Git`)<br>
 <br>
