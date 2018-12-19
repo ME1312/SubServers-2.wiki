@@ -79,7 +79,7 @@ Settings:
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES-128<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES-192<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES-256<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Allowed-Connections` **[Address List]**: Whitelist addresses SubServers doesn't know. Integers in each address may be replaced with the wildcard `%` to match any number. (example: '192.168.0.%')<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Allowed-Connections` **[Address List]**: Whitelist addresses SubServers doesn't know. Integers in each address may be replaced with the wildcard `%` to match any number. (example: `192.168.0.%`)<br>
 <br>
 ```
 Hosts:
