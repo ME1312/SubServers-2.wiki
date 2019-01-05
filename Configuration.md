@@ -48,7 +48,6 @@ This is the main configuration file for the SubServers platform. Other add-ons u
 ```
 Settings:
   Version: '2.11.2a+'
-  Log-Creator: true
   Override-Bungee-Commands: true
   UPnP:
     Forward-Proxy: true
@@ -64,7 +63,6 @@ Settings:
 ```
 `Settings` **[Object]**: Settings for the SubServers.Bungee add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
-&nbsp; &nbsp; `Log-Creator` **[Boolean]**: Whether SubCreator should log the output of it's build scripts to console<br>
 &nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]** (Optional): Whether the default BungeeCord commands should be overridden by SubServers code<br>
 &nbsp; &nbsp; `UPnP` **[Object]**: Automatic Port Forwarding Options<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Forward-Proxy` **[Boolean]**: Whether or not to forward the proxy's listeners<br>
@@ -91,6 +89,7 @@ Hosts:
     Port-Range: 25500-25559
     Directory: './SubServers/Servers'
     Git-Bash: '%ProgramFiles%\Git'
+    Log-Creator: true
 ```
 `Hosts` **[Object]**: Settings for each Host<br>
 &nbsp; &nbsp; `<Host Name>` **[Object]**: The name of this group of settings is the name of the host<br>
@@ -102,7 +101,8 @@ Hosts:
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Address]**: The address of this host. All subservers on this host will use this address.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Port-Range` **[Integer Range]**: A range of ports to be auto selected from when no port number is supplied to SubCreator<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: Path to where the servers will be saved on the machine<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` **[File Path]** (Windows Only): Path to the install location of Git Bash. This value can include system variables. (example: `%ProgramFiles%/Git`)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` **[File Path]** (Windows Only): Path to the install location of Git Bash. This value can include system variables.<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Log-Creator` **[Boolean]**: Whether SubCreator should log the output of it's build scripts to console<br>
 <br>
 ```
 Servers:
