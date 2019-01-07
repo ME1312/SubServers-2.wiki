@@ -90,4 +90,4 @@ This is an extra set of steps you may need to do if SubServers.Sync cannot find 
 1. Download your favorite commit of SubServers.Console ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 2. Put SubServers.Console into your proxy's plugins
 3. Start your proxy
-4. You can now access the commands `/popouts` and `/popoutc` for subservers and subcreator instances respectively
+4. You can now access the commands `/popout` and `/autopopout`
