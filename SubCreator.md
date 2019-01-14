@@ -26,8 +26,7 @@ Template:
     - OtherTemplate
     Server-Type: 'Custom'
     Use-Cache: true
-    Shell-Location: 'build.sh'
-    Permission: '+x'
+    Executable: 'bash build.sh'
     Run-On-Finish: true
   Settings:
     Motd: 'Example Setting'
@@ -41,13 +40,12 @@ All values are Optional. This is what each one does:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`Import` - Import other templates by name<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`Server-Type` - Sets the [ServerType](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Bungee/net/ME1312/SubServers/Bungee/Host/SubCreator.ServerType.html)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`Use-Cache` - Creates and forwards a valid cache directory to the build script when true<br>
-&nbsp;&nbsp;&nbsp;&nbsp;`Shell-Location` - File path for launching a build script<br>
-&nbsp;&nbsp;&nbsp;&nbsp;`Permission` Permission to give that build script after copy (requires `Shell-Location`)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`Executable` - Command/script used to build the server<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`Run-On-Finish` - Sets if the SubServer will be started once SubCreator is finished<br>
 `Settings` - Sets the server's default options once the SubCreator is finished. Additionally, this group's strings can use these variables: `$name$`, `$template$`, `$type$`, `$version$`, and `$port$`<br><br>
 
 __build.sh__:<br>
-This is an optional build script defined by `Shell-Location` in `template.yml`. This script uses bash as it's interpreter, even on windows. You can use the following environment variables available for server creation in addition to the system's own:<br>
+This is an optional build script defined by `Executable` in `template.yml`. You can use the following environment variables available for server creation in addition to the system's own:<br>
 `name` - The name of the server as requested by the user<br>
 `template` - The name of the template being used<br>
 `type` - The [ServerType](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Bungee/net/ME1312/SubServers/Bungee/Host/SubCreator.ServerType.html) this script is building<br>
