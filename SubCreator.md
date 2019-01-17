@@ -53,4 +53,5 @@ This is an optional build script defined by `Executable` in `template.yml`. You 
 `sp_version` - The sponge build version parsed by the creator (FORGE and SPONGE servers only)<br>
 `mcf_version` - The forge build version parsed by the creator (FORGE servers only)<br>
 `port` - The port number as requested by the user or the creator<br>
+`address` - The bind address from the host's configuration<br>
 `cache` - The caching directory (only when requested in `template.yml`)<br><br>
