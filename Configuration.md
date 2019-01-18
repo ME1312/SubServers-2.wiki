@@ -135,7 +135,10 @@ Servers:
 &nbsp; &nbsp; &nbsp; &nbsp; `Motd` **[Colored String]**: Set the MOTD of the subserver<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Log` **[Boolean]**: Whether this subserver should log to console<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: The path to the server directory relative to the path set by the host<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Executable` **[File Path/String]**: A command to execute or a path to an executable script to execute relative to the directory set by the subserver<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Executable` **[File Path/String]**: A command to execute or the path to a script to execute relative to the directory set above. This value can use the following variables in addition to the system's own:<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** name (the name of the server)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** address (the bind address of the host)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** port (the port number of the server)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Stop-Command` **[String]**: A command that will shutdown the server program<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Stop-Action` **[Enum Value]**: Set what should happen after the server stops. Valid values:<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** NONE (do nothing on stop)<br>
