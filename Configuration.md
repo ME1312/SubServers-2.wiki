@@ -9,7 +9,7 @@ The text in square brackets represents the type of value expected. The word `Lis
 `File Path` - A String value representing a file path. Relative paths begin from the working directory unless otherwise specified.<br>
 `Item` - A String that represents an item in-game (`1:6`, `minecraft:polished_andesite`)<br>
 `Integer` - A number value<br>
-`Integer Range` - Two Integers representing any number between them seperated by a dash (`25500-25559`)<br>
+`Integer Range` - Two Integers representing any number between them (`25500-25559`)<br>
 `Object` - A group containing other settings<br>
 `Socket Address` - A String containing an IPv4 address and port number seperated by a colon (`'127.0.0.1:25565'`)<br>
 `String` - A text value (`'Hello There!'`)<br>
