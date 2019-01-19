@@ -221,11 +221,11 @@ Sync:
   Server-Priorities: true
 ```
 `Sync` **[Object]** (Optional): Additional options to be synced from SubServers.Bungee<br>
-&nbsp; &nbsp; `Disabled-Commands` **[Boolean]** (Optional): Sync `disabled_commands` (BungeeCord)<br>
-&nbsp; &nbsp; `Forced-Hosts` **[Boolean]** (Optional): Sync `forced_hosts` (BungeeCord)<br>
-&nbsp; &nbsp; `Motd` **[Boolean]** (Optional): Sync `motd` (BungeeCord)<br>
-&nbsp; &nbsp; `Player-Limit` **[Boolean]** (Optional): Sync `player_limit` and `max_players` (BungeeCord)<br>
-&nbsp; &nbsp; `Server-Priorities` **[Boolean]** (Optional): Sync `priorities` (BungeeCord)<br>
+&nbsp; &nbsp; `Disabled-Commands` **[Boolean]**: Sync `disabled_commands` (BungeeCord)<br>
+&nbsp; &nbsp; `Forced-Hosts` **[Boolean]**: Sync `forced_hosts` (BungeeCord)<br>
+&nbsp; &nbsp; `Motd` **[Boolean]**: Sync `motd` (BungeeCord)<br>
+&nbsp; &nbsp; `Player-Limit` **[Boolean]**: Sync `player_limit` and `max_players` (BungeeCord)<br>
+&nbsp; &nbsp; `Server-Priorities` **[Boolean]**: Sync `priorities` (BungeeCord)<br>
 <br>
 ## SubServers.Client
 ### [&lt;Plugin Directory&gt;/config.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Client/config.yml)
