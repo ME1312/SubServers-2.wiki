@@ -39,7 +39,7 @@ servers:
 `servers` **[Object]**: Settings for each Server. It is required that you have at least one server defined here for BungeeCord to start. Note that servers defined here may be overridden by SubServers with the same name. When this happens, the configuration options for the SubServer will overwrite the options saved here; making the content of these values redundant.<br>
 &nbsp; &nbsp; `<Server Name>` **[Object]**: The name of this group of settings is the name of your server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `display` **[String]** (Optional): Set the display name for the server<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `group` **[String List]** (Optional): Set what groups the server is in (Creates new groups when needed)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `group` **[String List]** (Optional): Set what groups the server is in (Creates new groups if needed)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `motd` **[Colored String]**: Set the MOTD of the server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `address` **[Socket Address]**: Tell BungeeCord how to connect to the server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `restricted` **[Boolean]**: Require players to have a permission to be able join the server<br>
