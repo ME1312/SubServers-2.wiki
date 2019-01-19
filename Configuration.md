@@ -71,7 +71,7 @@ Settings:
 &nbsp; &nbsp; &nbsp; &nbsp; `Forward-SubData` **[Boolean]**: Whether or not to forward SubData<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Forward-Servers` **[Boolean]**: Whether or not to forward the SubServers<br>
 &nbsp; &nbsp; `SubData` **[Object]**: Settings for the SubData Server<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: Address for SubData to listen on (`0.0.0.0` to listen on all addresses)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: Address for SubData to listen on (`0.0.0.0` for all addresses)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: Password required for incoming connections<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic. Valid values include, but are not limited to:<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `NONE`: Disables encryption<br>
@@ -104,7 +104,7 @@ Hosts:
 &nbsp; &nbsp; &nbsp; &nbsp; `Port-Range` **[Integer Range]**: A range of ports to be auto selected from when no port number is supplied to SubCreator<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: Path to where the servers will be saved on the machine<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` **[File Path]** (Windows Only): Path to the install location of Git Bash. This value can include system variables.<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Log-Creator` **[Boolean]**: Whether SubCreator should log the output of it's build scripts to console<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Log-Creator` **[Boolean]**: Whether SubCreator should log the output of it's scripts to console<br>
 <br>
 ```
 Servers:
@@ -176,13 +176,13 @@ Settings:
 ```
 `Settings` **[Object]**: Settings for the SubServers.Host add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
-&nbsp; &nbsp; `Console-Log` **[Boolean]**: Whether SubCreator/SubServers should log to the SubServers.Host console<br>
-&nbsp; &nbsp; `Network-Log` **[Boolean]**: Whether SubCreator/SubServers should send log messages to SubServers.Bungee<br>
+&nbsp; &nbsp; `Console-Log` **[Boolean]**: Whether SubCreator/SubServers should log to the console<br>
+&nbsp; &nbsp; `Network-Log` **[Boolean]**: Whether SubCreator/SubServers should send log messages to SubServers.Bungee over the network.<br>
 &nbsp; &nbsp; `Server-Bind` **[Address]**: Local address for servers created by SubCreator to bind to<br>
 &nbsp; &nbsp; `UPnP` **[Object]**: Automatic Port Forwarding Options<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Forward-Servers` **[Boolean]**: Whether or not to forward the SubServers<br>
 &nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Name` **[Enum Value]**: The name of the Host as defined in the global configuration. Additionally, the host specified needs to be equipped with a driver that can handle a SubData connection. (like the `NETWORK` driver)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Name` **[Enum Value]**: The name of the Host as defined in the global configuration. Additionally, the host specified needs to be equipped with a driver that can handle a SubData connection.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: The password to login with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic (Must match the one the server uses)<br>
@@ -221,11 +221,11 @@ Sync:
   Server-Priorities: true
 ```
 `Sync` **[Object]** (Optional): Additional options to be synced from SubServers.Bungee<br>
-&nbsp; &nbsp; `Disabled-Commands` **[Boolean]** (Optional): Sync `disabled_commands` from BungeeCord's config<br>
-&nbsp; &nbsp; `Forced-Hosts` **[Boolean]** (Optional): Sync `forced_hosts` from BungeeCord's config<br>
-&nbsp; &nbsp; `Motd` **[Boolean]** (Optional): Sync `motd` from BungeeCord's config<br>
-&nbsp; &nbsp; `Player-Limit` **[Boolean]** (Optional): Sync `player_limit` and `max_players` from BungeeCord's config<br>
-&nbsp; &nbsp; `Server-Priorities` **[Boolean]** (Optional): Sync `priorities` from BungeeCord's config<br>
+&nbsp; &nbsp; `Disabled-Commands` **[Boolean]** (Optional): Sync `disabled_commands` (BungeeCord)<br>
+&nbsp; &nbsp; `Forced-Hosts` **[Boolean]** (Optional): Sync `forced_hosts` (BungeeCord)<br>
+&nbsp; &nbsp; `Motd` **[Boolean]** (Optional): Sync `motd` (BungeeCord)<br>
+&nbsp; &nbsp; `Player-Limit` **[Boolean]** (Optional): Sync `player_limit` and `max_players` (BungeeCord)<br>
+&nbsp; &nbsp; `Server-Priorities` **[Boolean]** (Optional): Sync `priorities` (BungeeCord)<br>
 <br>
 ## SubServers.Client
 ### [&lt;Plugin Directory&gt;/config.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Client/config.yml)
@@ -243,7 +243,7 @@ Settings:
 ```
 `Settings` **[Object]**: Settings for the SubServers.Client plugin<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
-&nbsp; &nbsp; `Ingame-Access` **[Boolean]**: Whether the interface and commands will be available (toggle API-only mode)<br>
+&nbsp; &nbsp; `Ingame-Access` **[Boolean]**: Whether the interface and commands will be available (API-only mode)<br>
 &nbsp; &nbsp; `Show-Addresses` **[Boolean]**: Toggle server addresses' visibility in the interface<br>
 &nbsp; &nbsp; `Use-Title-Messages` **[Boolean]**: Toggle the use of title messages in the interface<br>
 &nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
