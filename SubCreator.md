@@ -44,7 +44,7 @@ Template:
 &nbsp; &nbsp; &nbsp; &nbsp; `Executable` **[File Path/String]**: A command to execute or the path to a script to execute relative to the directory set above. This value can use the following variables in addition to the system's own:<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `name`: The name of the new server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `template`: The name of the template being used<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `type`: The [ServerType](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Bungee/net/ME1312/SubServers/Bungee/Host/SubCreator.ServerType.html) the template will create)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `type`: The [ServerType](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Bungee/net/ME1312/SubServers/Bungee/Host/SubCreator.ServerType.html) the template will create<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `version`: The minecraft version requested<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `sp_version`: The sponge build parsed by SubCreator (`FORGE` and `SPONGE` servers only)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `mcf_version`: The forge build parsed by SubCreator (`FORGE` servers only)<br>
