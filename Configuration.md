@@ -7,6 +7,7 @@ The text in square brackets represents the type of value expected. The word `Lis
 `Colored String` - A String that parses color codes (`'&b&lHello There!'`)<br>
 `Enum Value` - A String value that matches one from a predefined set<br>
 `File Path` - A String value representing a file path. Relative paths begin from the working directory (`~`) unless otherwise specified.<br>
+`Icon` - A String that represents an item in-game (`1:6`, `minecraft:polished_andesite`)<br>
 `Integer` - A number value<br>
 `Integer Range` - Two Integers representing any number between them seperated by a dash (`25500-25559`)<br>
 `Object` - A group containing other settings<br>
@@ -17,6 +18,7 @@ The text in square brackets represents the type of value expected. The word `Lis
 ### Value Modifiers
 The text in parenthesis is the modifier of the value. The following modifiers are used on this page:<br>
 `System` - The system set this value, so it is not recommended for you to change it<br>
+`Required` - The value is required for SubServers to function normally<br>
 `Optional` - The value is not required for SubServers to function normally<br>
 `<Platform> Only` - The value is only required to be correct on a specific platform. All other platforms can safely ignore this value.<br>
 <br>
@@ -72,11 +74,11 @@ Settings:
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: Address for SubData to listen on (`0.0.0.0` to listen on all addresses)<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: Password required for incoming connections<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData traffic. Valid values include, but are not limited to:<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** NONE (disables encryption)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES (alias for AES-128, default)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES-128<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES-192<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** AES-256<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `NONE`: Disables encryption<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `AES`: An alias for AES-128<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `AES-128`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `AES-192`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `AES-256`<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Allowed-Connections` **[Address List]**: Whitelist addresses SubServers doesn't know. Integers in each address may be replaced with the wildcard `%` to match any number. (example: `192.168.0.%`)<br>
 <br>
 ```
@@ -96,8 +98,8 @@ Hosts:
 &nbsp; &nbsp; &nbsp; &nbsp; `Enabled` **[Boolean]**: Whether this host is enabled<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Display` **[String]** (Optional): Set the display name for of host<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Driver` **[Enum Value]**: Set which driver this host should use. Valid values include, but are not limited to:<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** BUILT-IN (servers will be hosted on the same machine)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** NETWORK (for use with SubServers.Host)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `BUILT-IN`: For hosting servers from the same machine<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `NETWORK`: For use with SubServers.Host<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Address]**: The address of this host. All subservers on this host will use this address.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Port-Range` **[Integer Range]**: A range of ports to be auto selected from when no port number is supplied to SubCreator<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: Path to where the servers will be saved on the machine<br>
@@ -136,15 +138,15 @@ Servers:
 &nbsp; &nbsp; &nbsp; &nbsp; `Log` **[Boolean]**: Whether this subserver should log to console<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: The path to the server directory relative to the path set by the host<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Executable` **[File Path/String]**: A command to execute or the path to a script to execute relative to the directory set above. This value can use the following variables in addition to the system's own:<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** name (the name of the server)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** address (the bind address of the host)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** port (the port number of the server)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `name`: The name of the server<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `address`: The bind address of the host<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `port`: The port number of the server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Stop-Command` **[String]**: A command that will shutdown the server program<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Stop-Action` **[Enum Value]**: Set what should happen after the server stops. Valid values:<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** NONE (do nothing on stop)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** RESTART (restart if it stopped unexpectedly)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** REMOVE_SERVER (remove the server on stop)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** DELETE_SERVER (delete the server on stop)<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `NONE`: Do nothing on stop<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `RESTART`: Restart if it stopped unexpectedly<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `REMOVE_SERVER`: Remove the server on stop<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `DELETE_SERVER`: Delete the server on stop<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Run-On-Launch` **[Boolean]**: Whether this subserver will start as soon as it's loaded<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Restricted` **[Boolean]**: Require players to have a permission to be able join the subserver<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Incompatible` **[Enum Value List]** (Optional): List of subservers that cannot be run at the same time as this one<br>
