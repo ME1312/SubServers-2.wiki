@@ -38,7 +38,7 @@ Template:
 &nbsp; &nbsp; `Display` **[String]**: Set the display name of this template<br>
 &nbsp; &nbsp; `Icon` **[Item]**: Set the item icon of this template<br>
 &nbsp; &nbsp; `Build` **[Object]**: SubCreator build options<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Import` **[Enum Value]**: Import and run other templates by name<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Import` **[Enum Value List]**: Import and run other templates by name<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Server-Type` **[Enum Value]**: Set which [ServerType](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Bungee/net/ME1312/SubServers/Bungee/Host/SubCreator.ServerType.html) this template will build<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Use-Cache` **[Boolean]**: Creates and forwards a valid cache directory to the script when true<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Executable` **[File Path/String]**: A command to execute or the path to a script to execute relative to the directory set above. This value can use the following variables in addition to the system's own:<br>
