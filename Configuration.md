@@ -198,7 +198,7 @@ Settings:
   UPnP:
     Forward-Proxy: true
   SubData:
-    Name: `ExampleProxy`
+    Name: 'ExampleProxy'
     Address: '127.0.0.1:4391'
     Password: 'default'
     Encryption: 'AES'
@@ -239,6 +239,7 @@ Settings:
   Show-Addresses: false
   Use-Title-Messages: true
   SubData:
+    Name: 'Example'
     Address: '127.0.0.1:4391'
     Password: 'default'
     Encryption: 'AES'
