@@ -67,7 +67,7 @@ Settings:
 `Settings` **[Object]**: Settings for the SubServers.Bungee add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
 &nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]** (Optional): Whether the default BungeeCord commands should be overridden by SubServers code<br>
-&nbsp; &nbsp; `Run-On-Launch-Cooldown` **[Integer]** (Optional): Cooldown between starting each server with `Run-On-Launch` (in seconds)<br>
+&nbsp; &nbsp; `Run-On-Launch-Cooldown` **[Integer]** (Optional): Cooldown in seconds between auto-starting each server with the `Run-On-Launch` option<br>
 &nbsp; &nbsp; `UPnP` **[Object]**: Automatic Port Forwarding Options<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Forward-Proxy` **[Boolean]**: Whether or not to forward the proxy's listeners<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Forward-SubData` **[Boolean]**: Whether or not to forward SubData<br>
