@@ -1,6 +1,6 @@
 This page explains how to install SubServers 2 Add-ons. If you are having problems starting SubServers, be sure to check that your configs are up-to-date.
 
-### Prerequisites
+### Requirements
 These are the general requirements of SubServers for most platforms. Machines running SubServers apps should be up to these standards.
 
 __Windows__:
@@ -14,7 +14,8 @@ __MacOS/Linux__:
   * git
 
 ## SubServers.Bungee
-The main SubServers 2 add-on is known as SubServers.Bungee. If you came from that page, this is probably what you're looking for.
+The main SubServers 2 add-on is known as SubServers.Bungee. If you came from that page, this is probably what you're looking for.<br>
+**Please make sure your system meets the requirements above before continuing.**
 
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
 2. Name it `BungeeCord.jar` (case-sensitive)
@@ -22,6 +23,10 @@ The main SubServers 2 add-on is known as SubServers.Bungee. If you came from tha
 4. Put them both in a folder together
 5. You can now launch SubServers via your terminal: `java -jar SubServers.Bungee.jar`
 6. All commands can be accessed in console using `/sub help`
+
+### Tips for first-time users of SubServers
+* The host included by default is `~`
+* The first server you create should be named `Lobby` so that we know where to send players when they first join. You can change this setting in BungeeCord's own `config.yml`
 
 ### Patching in BungeeCord
 This is an extra set of steps you may need to do if SubServers.Bungee cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
