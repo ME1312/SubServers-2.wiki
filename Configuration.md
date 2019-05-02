@@ -141,6 +141,7 @@ Servers:
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: The path to the server directory relative to the path set by the host<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Executable` **[File Path/String]**: A command to execute or the path to a script to execute relative to the directory set above. This value can use the following variables in addition to the system's own:<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `name`: The name of the server<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `host`: The host this server belongs to<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `address`: The bind address of the host<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `port`: The port number of the server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Stop-Command` **[String]**: A command that will shutdown the server program<br>
