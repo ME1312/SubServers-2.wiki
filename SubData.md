@@ -5,7 +5,7 @@ This is the latest edition of SubData. SubServers.Bungee will open port 4391 (by
 
 ## Usage
 SubData has grown beyond SubServers into [its very own project](https://github.com/ME1312/SubData-2). This means that some things, like the API and Protocol Formatting, have been moved to more appropriate locations on [its new wiki](https://github.com/ME1312/SubData-2/wiki). Here are some topics you may be interested in:
-> Sending and Receiving Messages<br>
+> [Sending and Receiving Custom Messages](https://github.com/ME1312/SubData-2/wiki/Usage#working-with-packets-and-messages)<br>
 > Working with Multiple Data Channels<br>
 > Creating Custom Ciphers<br>
 > [Network States](https://github.com/ME1312/SubData-2/wiki/Protocol-States)<br>
