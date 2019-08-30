@@ -1,13 +1,20 @@
 SubCreator is the program that creates SubServers for you. This page goes over how to use it.
 
 ## Using SubCreator
-SubCreator can setup a subserver for you in 3-5 arguments.<br>
+**SubCreator can create a subserver for you in 3-5 arguments:**<br>
 `/sub create <Name> <Host> <Template> [Version] [Port]`<br>
 `Name` - Name of the new server<br>
 `Host` - Host to create it on<br>
 `Template` - Template to use<br>
-`Version` - Minecraft Version to create (optional)<br>
-`Port` - Port number to use (optional)<br>
+`Version` - Minecraft Version to create (may be optional)<br>
+`Port` - Port number to use (optional)<br><br>
+
+*If your template can provide it,*<br>
+**SubCreator can update a subserver for you in 1-2 arguments:**<br>
+`/sub update <SubServer> [Version]`<br>
+`SubServer` - Name of an existing server<br>
+`Version` - Minecraft Version to update to (may be optional)<br><br>
+
 
 ### SubCreator Templates
 SubCreator Templates are pre-made server folders with some special properties. To create a template, all you need to do is create a new folder inside the Templates directory and drop whatever files you need inside. On the SubCreator side of things, below are optional files you can use to customize the installation.<br><br>
