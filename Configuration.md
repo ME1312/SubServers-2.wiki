@@ -119,7 +119,7 @@ This is the configuration file that defines the SubServers themselves. Other add
 ```
 Settings:
   Version: '00w00a'
-  Override-Bungee-Commands: true
+  Run-On-Launch-Timeout: 15
 Servers:
   'Example':
     Enabled: false
@@ -165,7 +165,7 @@ Servers:
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `NONE`: Do nothing on stop<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `RESTART`: Restart if it stopped unexpectedly<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `REMOVE_SERVER`: Remove the server from memory on stop<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `RECYCLE_SERVER`: Move the server files 'Recently Deleted' on stop<br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `RECYCLE_SERVER`: Move the server files to 'Recently Deleted' on stop<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `DELETE_SERVER`: Delete the server files on stop<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Run-On-Launch` **[Boolean]**: Whether this subserver will start as soon as it's loaded<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Restricted` **[Boolean]**: Require players to have a permission to be able join the subserver<br>
