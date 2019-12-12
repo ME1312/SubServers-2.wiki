@@ -19,7 +19,7 @@ The main SubServers 2 add-on is known as SubServers.Bungee. If you came from tha
 
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
 2. Name it `BungeeCord.jar` (case-sensitive)
-3. Download your favorite commit of SubServers.Bungee ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+3. Download your favorite commit of SubServers.Bungee ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 4. Put them both in a folder together
 5. You can now launch SubServers via your terminal: `java -jar SubServers.Bungee.jar`
 6. All commands can be accessed in console using `/sub help`
@@ -31,7 +31,7 @@ The main SubServers 2 add-on is known as SubServers.Bungee. If you came from tha
 ### Patching in BungeeCord
 This is an extra set of steps you may need to do if SubServers.Bungee cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
 1. For Windows users, put the path to your JDK in your PATH variable. ([Click Here](https://www.youtube.com/watch?v=OpOTVwETq74) for a tutorial)
-2. Download SubServers.Patcher ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+2. Download SubServers.Patcher ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 3. Open Bash in this folder and run this command: `sh SubServers.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
 4. Once finished, you should be able to use the SubServers.Patched.jar on it's own
 
@@ -40,7 +40,7 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 
 1. Download GalaxiEngine ([Link](https://github.com/ME1312/GalaxiEngine/releases))
 2. Name it `GalaxiEngine.jar` (case-sensitive)
-3. Download your favorite commit of SubServers.Host ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+3. Download your favorite commit of SubServers.Host ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 4. Put them both in a folder together
 5. Start SubServers.Host (it should give you an error)
 6. If your on a different network than SubServers.Bungee:<br>
@@ -59,7 +59,7 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 ## SubServers.Sync
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
 2. Name it `BungeeCord.jar` (case-sensitive)
-3. Download your favorite commit of SubServers.Sync ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+3. Download your favorite commit of SubServers.Sync ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 4. Put them both in a folder together
 5. Start SubServers.Sync (it should give you an error)
 6. Enter your SubData Direct info in `~/SubServers/sync.yml`
@@ -69,7 +69,7 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 ### Patching in BungeeCord
 This is an extra set of steps you may need to do if SubServers.Sync cannot find BungeeCord.jar, despite it clearly being there. (This problem most commonly occurs in multicraft panels)
 1. For Windows users, put the path to your JDK in your PATH variable. ([Click Here](https://www.youtube.com/watch?v=OpOTVwETq74) for a tutorial)
-2. Download SubServers.Patcher ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+2. Download SubServers.Patcher ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 3. Open Bash in this folder and run this command: `sh SubServers.Patcher.sh BungeeCord.jar SubServers.Sync.jar`
 4. Once finished, you should be able to use the SubServers.Patched.jar on it's own
 
@@ -84,7 +84,7 @@ This is an extra set of steps you may need to do if SubServers.Sync cannot find 
 7. All SubServers.Client commands can be accessed in-game by using `/sub help`
 
 ## SubServers.Console
-1. Download your favorite commit of SubServers.Console ([Click Here](https://src.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
+1. Download your favorite commit of SubServers.Console ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 2. Put SubServers.Console into your proxy's plugins
 3. Start your proxy
 4. You can now access the commands `/popout` and `/autopopout`
