@@ -6,7 +6,7 @@ You may want to use Maven to handle the SubAPI dependency for you. If so, here's
 <repositories>
     <repository>
         <id>ME1312.net</id>
-        <url>https://src.ME1312.net/maven</url>
+        <url>https://dev.ME1312.net/maven</url>
     </repository>
 </repositories>
 <dependencies>
@@ -18,9 +18,9 @@ You may want to use Maven to handle the SubAPI dependency for you. If so, here's
 </dependencies>
 ```
 `artifactId` can be replaced with any of the SubData editions you see on this page.<br>
-`version` can be replaced with the [build version](https://src.me1312.net/jenkins/job/SubServers%20Platform/) of your choice.
+`version` can be replaced with the [build version](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) of your choice.
 <br>
-[![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fsrc.me1312.net%2Fmaven%2Fnet%2FME1312%2FSubServers%2FSubServers.Bungee%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://src.me1312.net/jenkins/job/SubServers%20Platform/)<br>
+[![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fdev.me1312.net%2Fmaven%2Fnet%2FME1312%2FSubServers%2FSubServers.Bungee%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://dev.me1312.net/jenkins/job/SubServers%20Platform/)<br>
 
 ### Using SubAPI as a Soft Dependancy
 A "Soft Dependancy" is where your plugin will use SubServers, but it is not required for your plugin to function properly.
@@ -51,7 +51,7 @@ __Pro-Tips for using SubServers as a Soft-Dependancy:__
 
 ## SubServers.Bungee
 This will show how to use SubAPI for SubServers.Bungee. For more detailed information visit this page:<br>
-[https://src.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Bungee/](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Bungee/)
+[https://dev.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Bungee/](https://dev.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Bungee/)
 
 ### Using SubAPI for Bungee
 Most of SubAPI can be accessed using this simple method `SubAPI.getInstance()`, however there's a bit more to it than just that. SubServers.Bungee works by extending BungeeCord classes to add more functionality, and overriding the methods to serve the extended classes. Knowing this, you can use it to your advantage.
@@ -83,16 +83,16 @@ SubServer subserver = (serverinfo instanceof SubServer)?(SubServer)serverinfo:nu
 
 ## SubServers.Sync & SubServers.Client
 This will show how to use SubAPI for SubServers.Sync and SubServers.Client since they are extremely similar in that regard. For more detailed information visit the page for your platform:<br>
-[https://src.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Sync/](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Sync/)<br>
-[https://src.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Client.Bukkit/](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Client.Bukkit/)<br>
-[https://src.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Client.Sponge/](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Client.Sponge/)
+[https://dev.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Sync/](https://dev.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Sync/)<br>
+[https://dev.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Client.Bukkit/](https://dev.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Client.Bukkit/)<br>
+[https://dev.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Client.Sponge/](https://dev.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Client.Sponge/)
 
 ### Using SubAPI for SubServers.Sync/SubServers.Client
 Like SubServers.Bungee, SubAPI methods can be accessed using the method `SubAPI.getInstance()`, however here most of the API is SubData packet based. This means you will have to create your own packets, or use the ones provided to you in the `Network.Packet` package. For more info on SubData [click here](https://github.com/ME1312/SubServers-2/wiki/SubData), to see what the JSON responses are for packets, [click here](https://github.com/ME1312/SubServers-2/tree/master/SubServers.Bungee/src/net/ME1312/SubServers/Bungee/Network/Packet).
 
 ## SubServers.Host
 This will show how to use SubAPI for SubServers.Host. For more detailed information visit this page:<br>
-[https://src.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Host/](https://src.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Host/)
+[https://dev.me1312.net/jenkins/job/SubServers Platform/javadoc/SubServers.Host/](https://dev.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Host/)
 
 ### GalaxiAPI
 [GalaxiEngine](https://github.com/ME1312/GalaxiEngine) is the backend that drives SubServers.Host as a standalone application. It provides most of the basic API methods you've come to expect, for example:
