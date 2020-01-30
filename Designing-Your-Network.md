@@ -1,4 +1,4 @@
-This page goes over some examples of ways you can layout your network. SubServers is very flexible, though, so these are far from being the only ones available to you. For more on how the puzzle pieces fit together, see [*How It Works*](https://github.com/ME1312/SubServers-2/wiki/How-It-Works).<br><br>
+This page goes over some examples of ways you can design your network. SubServers is very flexible, though, so these are far from being the only ones available to you. For more on how the puzzle pieces fit together, see [*How It Works*](https://github.com/ME1312/SubServers-2/wiki/How-It-Works).<br><br>
 
 
 ## I just need some servers
