@@ -1,5 +1,5 @@
 ![https://s33.postimg.cc/j7pn8l9wv/Sub_Servers_2.png](https://s33.postimg.cc/j7pn8l9wv/Sub_Servers_2.png)<br>
-This page goes over how SubServers is able to do what it does. Above is a chart explaining the relationship that the various apps have with each other. It is assumed that the appropriate version of SubServers.Client is installed on all the Minecraft servers.
+This page goes over how SubServers is able to do what it does. Above is a chart explaining the relationship that the various apps can have with each other. It is assumed that the appropriate version of SubServers.Client is installed on all the Minecraft servers. For the more useful, recommended network topologies, see [*Designing Your Network*](https://github.com/ME1312/SubServers-2/wiki/Designing-Your-Network).
 
 ### Legend
 The **Yellow Arrow** represents a player connection<br>
