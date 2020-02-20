@@ -24,7 +24,7 @@ This is an empty JSON file on the root folder, used to indicate that you would l
 
 __template.yml__:<br>
 This is a YAML file on the root folder, used to modify SubCreator's default configuration. This is it's full contents:<br>
-```
+```yml
 Template:
   Enabled: true
   Display: 'Example'
