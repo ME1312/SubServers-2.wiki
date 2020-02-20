@@ -26,7 +26,7 @@ The text in parenthesis is the modifier of the value. The following modifiers ar
 ## SubServers.Bungee
 ### [~/config.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Bungee/src/net/ME1312/SubServers/Bungee/Library/Files/bungee.yml) (Bungee Configuration)
 This is the main configuration file for BungeeCord itself. For values not added or modified by SubServers, please refer to the [BungeeCord configuration documentation.](https://www.spigotmc.org/wiki/bungeecord-configuration-guide/)
-```
+```yml
 servers:
   Lobby:
     display: 'TheHub'
@@ -48,7 +48,7 @@ servers:
 <br>
 ### ~/SubServers/config.yml (Global Configuration)
 This is the main configuration file for the SubServers platform. Other add-ons use settings in this configuration in addition to their own to work properly.
-```
+```yml
 Settings:
   Version: '00w00a'
   Smart-Fallback: true
@@ -89,7 +89,7 @@ Settings:
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `RSA-4096/AES-256`<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Whitelist` **[Address Mask List]**: Whitelist addresses SubServers doesn't know about. You can use simple addresses or you can select groups of addresses using CIDR notation.<br>
 <br>
-```
+```yml
 Hosts:
   '~':
     Enabled: true
@@ -116,7 +116,7 @@ Hosts:
 <br>
 ### ~/SubServers/servers.yml (Global Configuration)
 This is the configuration file that defines the SubServers themselves. Other add-ons use settings in this configuration in addition to their own to work properly.
-```
+```yml
 Settings:
   Version: '00w00a'
   Run-On-Launch-Timeout: 15
@@ -181,7 +181,7 @@ SubCreator Templates have their own directory structure and template configurati
 <br>
 ## SubServers.Host
 ### [~/config.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Host/src/net/ME1312/SubServers/Host/Library/Files/config.yml)
-```
+```yml
 Settings:
   Version: '00w00a'
   Console-Log: true
@@ -209,7 +209,7 @@ Settings:
 <br>
 ## SubServers.Sync
 ### [~/SubServers/sync.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Sync/src/net/ME1312/SubServers/Sync/Library/Files/config.yml)
-```
+```yml
 Settings:
   Version: '00w00a'
   Override-Bungee-Commands: true
@@ -230,7 +230,7 @@ Settings:
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]** (Optional): The password to login with<br>
 <br>
-```
+```yml
 Sync:
   Disabled-Commands: false
   Forced-Hosts: true
@@ -248,7 +248,7 @@ Sync:
 ## SubServers.Client
 ### [&lt;Plugin Directory&gt;/config.yml](https://github.com/ME1312/SubServers-2/blob/master/SubServers.Client/config.yml)
 This configuration remains the same on all server platforms for ease of use.
-```
+```yml
 Settings:
   Version: '00w00a'
   API-Only-Mode: false
