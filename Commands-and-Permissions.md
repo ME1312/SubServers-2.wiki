@@ -85,7 +85,7 @@ Lastly, you can select subservers using their hosts. To begin selecting using ho
 ```
 <br>
 
-**Selecting all SubServers:** *(SubServers must all belong to a host)*<br>
+**Selecting all SubServers:** *(SubServers must all belong to a Host)*<br>
 ```
 /sub cmd ::* say Hello World!
 ```
