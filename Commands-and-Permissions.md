@@ -158,7 +158,7 @@ Updates one or more subservers on the network. For more information about this p
 
 Like in `/sub create`, the version argument is template-dependent in this command, meaning that it is only required if your template requires it. Similarly, it will only be used if your template uses it. Additionally, your template might not support updating at all. If this is the case, the command will fail.<br>
 
-When selecting multiple servers, keep in mind that some templates use this command to rebuild their cache like the default templates `Spigot` and `Vanilla`. In such cases, you would want to update a single server first to rebuild the cache and then update the rest in bulk.<br><br>
+When selecting multiple servers, keep in mind that some templates use this command to rebuild their cache, like the default templates `Spigot` and `Vanilla`. In such cases, you would want to update a single server first to rebuild the cache and then update the rest in bulk.<br><br>
 
 
 ## /sub delete
