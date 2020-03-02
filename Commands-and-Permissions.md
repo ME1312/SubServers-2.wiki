@@ -1,4 +1,11 @@
-This page defines all the commands provided by SubServers apps across your network and their permissions where they apply.<br><br>
+This page defines all the commands provided by SubServers apps across your network and their permissions where they apply.<br>
+
+> **Topics on This Page:**<br>
+> [BungeeCord Commands](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#BungeeCord-Commands)<br>
+> [SubServers Commands](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#SubServers-Commands)<br>
+> [Selecting Multiple Servers](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#Selecting-Multiple-Servers)<br>
+
+<br>
 
 ### BungeeCord Commands
 
@@ -9,8 +16,25 @@ SubServers does provide for some of the more well-known BungeeCord commands as w
 
 This is the main group of commands provided by SubServers that are intended for use by server admins.<br>
 
-For in-game users, these commands are all handled by SubServers.Client. So when applying these permissions, apply them on the servers, not the proxies. The above permission is required to access any commands in this group as a whole.<br><br>
+For in-game users, these commands are all handled by SubServers.Client. So when applying these permissions, apply them on the servers, not the proxies. The above permission is required to access any commands in this section as a whole.<br>
 
+> **Command Descriptions:**<br>
+> [/sub](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub)<br>
+> [/sub help](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-help)<br>
+> [/sub version](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-version)<br>
+> [/sub info](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-info)<br>
+> [/sub start](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-start)<br>
+> [/sub restart](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-restart)<br>
+> [/sub stop](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-stop)<br>
+> [/sub terminate](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-terminate)<br>
+> [/sub command](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-command)<br>
+> [/sub sudo](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-sudo)<br>
+> [/sub teleport](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-teleport)<br>
+> [/sub create](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-create)<br>
+> [/sub update](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-update)<br>
+> [/sub delete](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-update)<br>
+
+<br>
 
 ## /sub
 **Aliases:** `sub`, `subserver`, `subservers`<br>
