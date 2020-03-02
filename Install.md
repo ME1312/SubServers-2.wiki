@@ -1,5 +1,14 @@
 This page explains how to install SubServers 2 Add-ons. If you are having problems starting SubServers, be sure to check that your configs are up-to-date.
 
+> **Topics on This Page:**<br>
+> [Requirements](https://github.com/ME1312/SubServers-2/wiki/Install#Requirements)<br>
+> [SubServers.Bungee](https://github.com/ME1312/SubServers-2/wiki/Install#SubServersBungee)<br>
+> [SubServers.Host](https://github.com/ME1312/SubServers-2/wiki/Install#SubServersSync)<br>
+> [SubServers.Sync](https://github.com/ME1312/SubServers-2/wiki/Install#SubServersHost)<br>
+> [SubServers.Client](https://github.com/ME1312/SubServers-2/wiki/Install#SubServersClient)<br>
+> [SubServers.Console](https://github.com/ME1312/SubServers-2/wiki/Install#SubServersConsole)<br>
+
+
 ### Requirements
 These are the general requirements of SubServers for most platforms. Machines running SubServers apps should be up to these standards.
 
