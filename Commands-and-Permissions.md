@@ -41,7 +41,7 @@ Sends you information about all known objects within SubServers in a detailed, y
 
 ## /sub info
 **Aliases:** `info`, `status`<br>
-**Usage:** `/sub info [proxy|host|group|server] <Name>`<br>
+**Usage:** `/sub info [proxy|host|group|server|player] <Name>`<br>
 **Examples:**<br>
 &nbsp; &nbsp; `/sub info Server1`<br>
 &nbsp; &nbsp; `/sub info server Server1`<br><br>
