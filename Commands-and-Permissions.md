@@ -223,7 +223,7 @@ You can also use groups to select servers. To begin selecting using groups, type
 ```
 <br>
 
-**Selecting all Servers that the Server you are currently on shares a Group with:**<br>
+**Selecting all Servers that the server you are currently on shares a Group with:**<br>
 ```
 /sub cmd :. say Hello World!
 ```
