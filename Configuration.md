@@ -1,5 +1,11 @@
 This page explains how to configure the SubServers 2 Add-ons. This page will remain updated to the latest snapshot version. Options are all assumed to be required unless otherwise noted.<br>
 
+> **Topics on This Page:**<br>
+> [SubServers.Bungee](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersBungee)<br>
+> [SubServers.Host](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersSync)<br>
+> [SubServers.Sync](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersHost)<br>
+> [SubServers.Client](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersClient)<br>
+
 ### Value Types
 The text in square brackets represents the type of value expected. The word `List` defines a list of values of the type before the word. When multiple are specified, you may chose whichever one is the most convenient. The following value types are used on this page:<br>
 `Address` - A String containing an IPv4 address (`'127.0.0.1'`)<br>
