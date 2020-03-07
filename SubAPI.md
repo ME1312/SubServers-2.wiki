@@ -36,7 +36,7 @@ First, Make a method to see if SubServers v2.11.2a+ is available using reflectio
 public boolean isSubServers2() {
     try {
         net.ME1312.SubServers.Bungee.SubAPI api = net.ME1312.SubServers.Bungee.SubAPI.class.cast(net.ME1312.SubServers.Bungee.SubAPI.class.getMethod("getInstance").invoke(null));
-        if (api.getWrapperVersion().compareTo(net.ME1312.SubServers.Bungee.Library.Version.Version.class.getConstructor(String.class).newInstance("2.11.2a")) >= 0) {
+        if (api.getWrapperVersion().compareTo(net.ME1312.Galaxi.Library.Version.Version.class.getConstructor(String.class).newInstance("2.14a")) >= 0) {
             return true;
         } else {
             return false;
@@ -48,7 +48,7 @@ public boolean isSubServers2() {
 ```
 So what happens here is:<br>
 1. If there is any sort of error getting these classes, return false.<br>
-2. If the SubServers Version is less than 2.11.2a, return false.<br>
+2. If the SubServers Version is less than 2.14a, return false.<br>
 3. Otherwise, your good to go (returns true)<br><br>
 
 __Pro-Tips for using SubServers as a Soft-Dependancy:__
