@@ -107,8 +107,6 @@ This will show how to use SubAPI for SubServers.Host. For more detailed informat
 * Configuration APIs
 * A Task Scheduler API
 
-So, you're going to have to import GalaxiAPI to have SubServers.Host load your plugins. [Maven details](https://github.com/ME1312/GalaxiEngine/wiki/Usage#galaxi-via-maven)
-
 ### Creating your plugin
 Plugin structure is pretty simple, all you need is a main class annotated with `@Plugin`:
 ```java
