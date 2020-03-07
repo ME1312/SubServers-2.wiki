@@ -134,4 +134,4 @@ So, what happens here is:<br>
 2. You're listening to `GalaxiStartEvent` and `GalaxiStopEvent` to enable and disable your plugin respectively.<br>
 
 ### Using SubAPI for Hosts
-Most of SubAPI of the code more closely resembles the API for [SubServers.Client](#subserverssync--subserversclient) (being SubData packet based). To access GalaxiAPI, call to `Galaxi.getInstance()`.
+The SubAPI portion of the code more closely resembles the API for [SubServers.Client](#subserverssync--subserversclient) (being SubData packet based). To access GalaxiAPI, call to `Galaxi.getInstance()`.
