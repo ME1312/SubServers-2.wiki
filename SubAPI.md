@@ -79,13 +79,15 @@ public void subDisable() {
 <br>
 
 __Bungee ServerInfo:__<br>
-Just about any time you get a ServerInfo variable you can parse it to the SubServers equivalent if it exists:
+Just about any time you get a ServerInfo variable you can parse it to it's SubServers equivalent:
 ```java
 Server server = (serverinfo instanceof Server)?(Server)serverinfo:null;
-// This will get you the SubServers wrapped version of a server if that server has been registered within SubServers
+// This will get you the SubServers wrapped version of a server
+// if that server has been registered within SubServers
 
 SubServer subserver = (serverinfo instanceof SubServer)?(SubServer)serverinfo:null;
-// This will get you the server as a SubServer if it was registered as a SubServer in the first place
+// This will get you the server as a SubServer
+// if it was registered as a SubServer in the first place
 ```
 
 ## SubServers.Sync & SubServers.Client
