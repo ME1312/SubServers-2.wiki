@@ -23,7 +23,7 @@ You may want to use Maven to handle the SubAPI dependency for you. If so, here's
     </dependency>
 </dependencies>
 ```
-`artifactId` can be replaced with any of the SubData editions you see on this page.<br>
+`artifactId` can be replaced with the SubServers app name for the platform of your choice.<br>
 `version` can be replaced with the [build version](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) of your choice.
 <br>
 [![](https://img.shields.io/badge/dynamic/xml.svg?label=latest%20build&url=https%3A%2F%2Fdev.me1312.net%2Fmaven%2Fnet%2FME1312%2FSubServers%2FSubServers.Bungee%2Fmaven-metadata.xml&query=%2F%2Fversioning%2Frelease&colorB=blue)](https://dev.me1312.net/jenkins/job/SubServers%20Platform/)<br>
