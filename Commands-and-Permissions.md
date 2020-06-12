@@ -174,7 +174,7 @@ The version argument is template-dependent in this command, meaning that it is o
 **Usage:** `/sub update <SubServers> [Version]`<br>
 **Examples:**<br>
 &nbsp; &nbsp; `/sub update Server2`<br>
-&nbsp; &nbsp; `/sub update Server2 1.14.2`<br><br>
+&nbsp; &nbsp; `/sub update Server2 1.14.4`<br><br>
 
 Updates one or more subservers on the network. For more information about this process, see the [SubCreator](https://github.com/ME1312/SubServers-2/wiki/SubCreator) page.<br>
 
