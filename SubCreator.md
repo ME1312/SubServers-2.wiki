@@ -11,8 +11,8 @@ SubCreator is the program that creates SubServers for you. This page goes over h
 
 *If your template can provide it,*<br>
 **SubCreator can update a subserver for you in 1-2 arguments:**<br>
-`/sub update <SubServer> [Version]`<br>
-`SubServer` - Name of an existing server<br>
+`/sub update <Subservers> [Version]`<br>
+`Subservers` - Name of existing server(s)<br>
 `Version` - Minecraft Version to update to (may be optional)<br><br>
 
 
