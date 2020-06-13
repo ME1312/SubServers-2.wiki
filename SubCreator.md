@@ -64,7 +64,7 @@ Template:
 &nbsp; &nbsp; `Settings` **[Object]**: Sets the default options for the subserver. Any setting from the `Servers` section of the [main configuration](https://github.com/ME1312/SubServers-2/wiki/Configuration#subserversserversyml-global-configuration) is valid here. Additionally, you can use variables for this object's strings using this format: `$variable$`.<br><br>
 
 **Default Variables:**<br>
-The following variables are provided to you for use in the `Settings` section, `Executable`, File replacements, and in your build script:<br>
+The following variables are available for use in the `Settings` section, `Executable` build option, File replacements, and in your build script:<br>
  **->** `player`: The UUID of the player who created this server (empty for CONSOLE)<br>
   **->** `name`: The name of the new server<br>
  **->** `host`: The name of the host that was selected<br>
@@ -75,7 +75,7 @@ The following variables are provided to you for use in the `Settings` section, `
  **->** `port`: The port number of the new server<br>
 
 **Scripting Variables:**<br>
-Additionally, the following variables are also available for use in `Executable` and your build script in addition to the system's own variables:<br>
+The following variables are also available for use in `Executable` build option and your build script in addition to the system's own variables:<br>
  **->** `java`: The full path of the current java executable<br>
  **->** `mode`: The build mode requested (`CREATE` or `UPDATE`)<br>
  **->** `sp_version`: The sponge build parsed by SubCreator (`FORGE` and `SPONGE` servers only)<br>
