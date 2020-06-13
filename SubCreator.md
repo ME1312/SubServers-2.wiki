@@ -93,12 +93,12 @@ As you may have seen in the previous section, it is possible for SubCreator to m
 That's great, you may be thinking to yourself, but how do you opt-in a file? Well, SubCreator uses the `Replace` build option and a format very similar to that of `.gitignore` files to accomplish this task.<br><br>
 
 > `\`: Used to escape a character with special meaning<br>
-> `!`: Used to negate a previous include statement<br>
-> `/`: Used to match a full file path<br>
+> `!`: Used to negate a previous include statement (at the start of a line)<br>
+> `/`: Used to match a full file path (at the start of a line)<br>
 > `[A-Z]`: Used to select a single character in the specified range (RegEx style)<br>
 > `?`: Used to select any single character, not including `/`<br>
 > `*`: Used to select any number of characters, but not `/`<br>
-> `**`: Used to select any number of characters, including `/`, at the beginning or at the end of an include statement
+> `**`: Used to select any number of characters, including `/` (at the start or end of a line)
 
 Formatting rules for file inclusion statements.<br><br>
 
