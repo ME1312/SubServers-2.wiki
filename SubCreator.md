@@ -45,7 +45,7 @@ Template:
     Motd: 'Example Setting'
     Executable: 'java -jar myfile.jar'
 ```
-`Template` **[Object]**: Settings container for this template. All of these values are optional unless otherwise specified. See the [Configuration](https://github.com/ME1312/SubServers-2/wiki/Configuration) for more info on the value types and modifiers used here.<br>
+`Template` **[Object]**: Settings container for this template. All of these values are optional unless otherwise specified. See [Configuration](https://github.com/ME1312/SubServers-2/wiki/Configuration) for more info on the value types and modifiers used here.<br>
 &nbsp; &nbsp; `Enabled` **[Boolean]**: Set whether this template is enabled<br>
 &nbsp; &nbsp; `Display` **[String]**: Set the display name of this template<br>
 &nbsp; &nbsp; `Icon` **[Item]**: Set the item icon of this template<br>
