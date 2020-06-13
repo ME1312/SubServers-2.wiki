@@ -17,7 +17,7 @@ SubCreator is the program that creates SubServers for you. This page goes over h
 
 
 ## SubCreator Templates
-SubCreator Templates are pre-made server folders with some special properties. To create a template, all you need to do is create a new folder inside the Templates directory and drop whatever files you need inside. On the SubCreator side of things, below are optional files you can use to customize the installation.<br><br>
+SubCreator Templates are pre-made server folders with some special properties. To create a template, all you need to do is create a new folder inside the Templates directory and drop whatever files you need inside. On the SubCreator side of things, below is documentation on an optional file you can use to customize the installation.<br><br>
 
 ### /template.yml
 This is a YAML file on the root folder, used to modify SubCreator's default configuration. This is it's full contents:<br>
