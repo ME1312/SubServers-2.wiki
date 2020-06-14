@@ -90,7 +90,7 @@ As you may have seen in the previous section, it is possible for SubCreator to m
 ### File Selection Format
 That's great, you may be thinking to yourself, but how do you opt-in a file? Well, SubCreator uses the `Replace` build option and a format very similar to that of `.gitignore` files to accomplish this task.<br><br>
 
-> `!`: Negates a previous include statement<br>
+> `!`: Negates a previous inclusion statement<br>
 > `%`: Select using a Regular Expression (Advanced)<br>
 > `/`: Select a full file path, not just the end of one
 
