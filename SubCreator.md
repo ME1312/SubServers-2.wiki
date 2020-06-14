@@ -16,10 +16,10 @@ SubCreator is the program that creates SubServers for you. This page goes over h
 `Version` - Minecraft Version to update to (may be optional)<br><br>
 
 
-## SubCreator Templates
+# SubCreator Templates
 SubCreator Templates are pre-made server folders with some special properties. To create a template, all you need to do is create a new folder inside the Templates directory and drop whatever files you need inside. On the SubCreator side of things, below is documentation on an optional file you can use to customize the installation.<br><br>
 
-### /template.yml
+## /template.yml
 This is a YAML file on the root folder, used to modify SubCreator's default configuration. This is it's full contents:<br>
 ```yml
 Template:
@@ -51,7 +51,7 @@ Template:
 &nbsp; &nbsp; `Icon` **[Item]**: Set the item icon of this template<br>
 &nbsp; &nbsp; `Build` **[Object]**: SubCreator build options<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Import` **[Enum Value List]**: Import and run other templates by name<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Replace` **[File Path List]**: Select files to replace variables in ([How?](https://github.com/ME1312/SubServers-2/wiki/SubCreator#Other-Files))<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Replace` **[File Path List]**: Select files to replace variables in ([How?](https://github.com/ME1312/SubServers-2/wiki/SubCreator#file-selection-format))<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Replacements` **[Object]**: Define custom variables for this build<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Server-Type` **[Enum Value]**: Set which [ServerType](https://dev.me1312.net/jenkins/job/SubServers%20Platform/javadoc/SubServers.Bungee/net/ME1312/SubServers/Bungee/Host/SubCreator.ServerType.html) this template will build<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Use-Cache` **[Boolean]**: Creates and forwards a valid cache directory to the build script<br>
@@ -82,26 +82,29 @@ The following variables are also available for use in the `Executable` build opt
  **->** `mcf_version`: The forge build parsed by SubCreator (`FORGE` servers only)<br>
  **->** `cache`: The caching directory (only when `Use-Cache` is true)<br><br>
 
-### Other Files
+## Using Variables in Other Files
 As you may have seen in the previous section, it is possible for SubCreator to make replacements for variables in completely unrelated files included with your template. Here are some things to note:
 * Aside from `/server.properties`, you have to opt-in a file to make replacements in it
-* Variables in these files use this format: `SubServers::variable`
+* Variables in these files use this format: `SubServers::variable`<br><br>
 
-<br>
-
-**Selecting Files:**<br>
+### File Selection Format
 That's great, you may be thinking to yourself, but how do you opt-in a file? Well, SubCreator uses the `Replace` build option and a format very similar to that of `.gitignore` files to accomplish this task.<br><br>
 
+> `!`: Negates a previous include statement<br>
+> `%`: Select using a Regular Expression (Advanced)<br>
+> `/`: Select a full file path, not just the end of one
+
+Inclusion statement modifiers. Use these at the beginning of a statement to determine how it's contents will be used when selecting files.<br><br>
+
 > `\`: Used to escape a character with special meaning<br>
-> `!`: Used to negate a previous include statement (at the start of a line)<br>
-> `/`: Used to match a full file path (at the start of a line)<br>
 > `[A-Z]`: Used to select a single character in the specified range (RegEx style)<br>
 > `?`: Used to select any single character, not including `/`<br>
 > `*`: Used to select any number of characters, but not `/`<br>
-> `**`: Used to select any number of characters, including `/` (at the start or end of a line)
+> `**`: Used to select any number of characters, including `/`, at the start or end of a line
 
-Formatting rules for file inclusion statements.<br><br>
+Special characters available for use in basic inclusion statements.<br><br>
 
+**Examples:**<br>
 ```
 /permissions.yml
 ```
