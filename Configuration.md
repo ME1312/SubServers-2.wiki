@@ -2,8 +2,8 @@ This page explains how to configure the SubServers 2 Add-ons. This page will rem
 
 > **Topics on This Page:**<br>
 > [SubServers.Bungee](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersBungee)<br>
-> [SubServers.Host](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersSync)<br>
-> [SubServers.Sync](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersHost)<br>
+> [SubServers.Host](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersHost)<br>
+> [SubServers.Sync](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersSync)<br>
 > [SubServers.Client](https://github.com/ME1312/SubServers-2/wiki/Configuration#SubServersClient)<br>
 
 ### Value Types
