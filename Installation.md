@@ -2,8 +2,8 @@ This page explains how to install SubServers 2 Add-ons. If you are having proble
 
 > **Topics on This Page:**<br>
 > [SubServers.Bungee](https://github.com/ME1312/SubServers-2/wiki/Installation#SubServersBungee)<br>
-> [SubServers.Host](https://github.com/ME1312/SubServers-2/wiki/Installation#SubServersSync)<br>
-> [SubServers.Sync](https://github.com/ME1312/SubServers-2/wiki/Installation#SubServersHost)<br>
+> [SubServers.Host](https://github.com/ME1312/SubServers-2/wiki/Installation#SubServersHost)<br>
+> [SubServers.Sync](https://github.com/ME1312/SubServers-2/wiki/Installation#SubServersSync)<br>
 > [SubServers.Client](https://github.com/ME1312/SubServers-2/wiki/Installation#SubServersClient)<br>
 > [SubServers.Console](https://github.com/ME1312/SubServers-2/wiki/Installation#SubServersConsole)<br>
 
