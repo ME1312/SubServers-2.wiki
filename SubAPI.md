@@ -2,7 +2,7 @@ SubAPI is the way to access the server manager through custom plugins. This page
 
 > **Topics on This Page:**<br>
 > [SubServers.Bungee](https://github.com/ME1312/SubServers-2/wiki/SubAPI#SubServersBungee)<br>
-> [SubServers.Host](https://github.com/ME1312/SubServers-2/wiki/SubAPI#SubServersSync)<br>
+> [SubServers.Host](https://github.com/ME1312/SubServers-2/wiki/SubAPI#SubServersHost)<br>
 > [SubServers.Sync](https://github.com/ME1312/SubServers-2/wiki/SubAPI#subserverssync--subserversclient)<br>
 > [SubServers.Client](https://github.com/ME1312/SubServers-2/wiki/SubAPI#subserverssync--subserversclient)<br>
 
