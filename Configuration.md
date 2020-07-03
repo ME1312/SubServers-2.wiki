@@ -61,8 +61,8 @@ Settings:
   Smart-Fallback:
     Enabled: true
     Fallback: true
-    Reconnect: true
-    DNS-Forward: true
+    Reconnect: false
+    DNS-Forward: false
   UPnP:
     Forward-Proxy: true
     Forward-SubData: false
@@ -232,8 +232,8 @@ Settings:
   Smart-Fallback:
     Enabled: true
     Fallback: true
-    Reconnect: true
-    DNS-Forward: true
+    Reconnect: false
+    DNS-Forward: false
   UPnP:
     Forward-Proxy: true
   SubData:
