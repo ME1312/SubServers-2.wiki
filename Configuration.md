@@ -57,7 +57,8 @@ This is the main configuration file for the SubServers platform. Other add-ons u
 ```yml
 Settings:
   Version: '00w00a'
-  Override-Bungee-Commands: true
+  Disabled-Overrides:
+  - '/server'
   Smart-Fallback:
     Enabled: true
     Fallback: true
@@ -78,7 +79,9 @@ Settings:
 ```
 `Settings` **[Object]**: Settings for the SubServers.Bungee add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
-&nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]**: Whether the default BungeeCord commands should be overridden by SubServers code<br>
+&nbsp; &nbsp; `Disabled-Overrides` **[String List]**: Disables certain features that SubServers overrides by name. Valid values:<br>
+&nbsp; &nbsp; &nbsp; &nbsp; **->** `/server`: SubServers' version of `/server`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; **->** `/glist`: SubServers' version of `/glist`<br>
 &nbsp; &nbsp; `Smart-Fallback` **[Object]**: Settings for the smarter, confidence-based server fallback system<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Enabled` **[Boolean]**: Enables Smart-Fallback for when you join initially<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Fallback` **[Boolean]**: Reroutes you to a fallback server when the server you're on goes down<br>
@@ -228,7 +231,8 @@ Settings:
 ```yml
 Settings:
   Version: '00w00a'
-  Override-Bungee-Commands: true
+  Disabled-Overrides:
+  - '/server'
   Smart-Fallback:
     Enabled: true
     Fallback: true
@@ -243,7 +247,9 @@ Settings:
 ```
 `Settings` **[Object]**: Settings for the SubServers.Sync add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
-&nbsp; &nbsp; `Override-Bungee-Commands` **[Boolean]** (Optional): Whether the default BungeeCord commands should be overridden by SubServers code<br>
+&nbsp; &nbsp; `Disabled-Overrides` **[String List]**: Disables certain features that SubServers overrides by name. Valid values:<br>
+&nbsp; &nbsp; &nbsp; &nbsp; **->** `/server`: SubServers' version of `/server`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; **->** `/glist`: SubServers' version of `/glist`<br>
 &nbsp; &nbsp; `Smart-Fallback` **[Object]**: Settings for the smarter, confidence-based server fallback system<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Enabled` **[Boolean]**: Enables Smart-Fallback for when you join initially<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Fallback` **[Boolean]**: Reroutes you to a fallback server when the server you're on goes down<br>
