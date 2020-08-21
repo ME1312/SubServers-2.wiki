@@ -15,7 +15,7 @@ These are the general requirements for running SubServers apps on popular platfo
 * [Java Development Kit 8+](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
 * [Git for Windows](https://gitforwindows.org/)
 
-__Java just doesn't install itself correctly on Windows.__<br>
+__Java doesn't install itself correctly on Windows.__<br>
 So, if you're having trouble using SubServers, make sure your system doesn't have the following issues:
 > If you are running a 64-bit system and download from *java.com*, you will receive 32-bit java, which will cause you problems down the line. You can verify this easily by running `/sub version` and checking that the value in [brackets] matches for both Windows and Java. If it does not, download the right one for your system from *oracle.com* directly.
 
