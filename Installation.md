@@ -1,4 +1,4 @@
-This page explains how to install SubServers 2 Add-ons. If you are having problems starting SubServers, be sure to check that your configs are up-to-date.
+This page explains how to install the SubServers apps. If you are having problems starting SubServers, be sure to check that your configs are up-to-date.
 
 > **Topics on This Page:**<br>
 > [SubServers.Bungee](https://github.com/ME1312/SubServers-2/wiki/Installation#SubServersBungee)<br>
@@ -27,7 +27,7 @@ __MacOS/Linux__:
   * `git`
 
 ## SubServers.Bungee
-The main SubServers 2 add-on is known as SubServers.Bungee. If you came from that page, this is what you're looking for.<br>
+The main SubServers 2 app is known as SubServers.Bungee. If you came from that page, this is probably what you're looking for.<br>
 **Please make sure your system meets the requirements above before continuing.**
 
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
