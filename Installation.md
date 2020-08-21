@@ -9,7 +9,8 @@ This page explains how to install the SubServers apps. If you are having problem
 
 
 ### Requirements
-These are the general requirements of SubServers for most platforms. Machines running SubServers apps should be up to these standards.
+These are the general requirements of SubServers apps for most platforms.
+Machines running SubServers apps should be up to these standards.
 
 __Windows__:
 * [Java Development Kit 8+](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
