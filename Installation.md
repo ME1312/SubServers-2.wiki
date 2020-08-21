@@ -9,7 +9,7 @@ This page explains how to install the SubServers apps. If you are having problem
 
 
 ### Requirements
-These are the general requirements of SubServers apps for most platforms.
+These are the general requirements of SubServers apps for most platforms.<br>
 Machines running SubServers apps should be up to these standards.
 
 __Windows__:
