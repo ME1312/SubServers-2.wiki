@@ -256,7 +256,7 @@ You can also use groups to select servers. To begin selecting using groups, type
 <br>
 
 ## Selecting Multiple SubServers using Hosts
-Lastly, you can select subservers using their hosts. To begin selecting using hosts, type a `::` before whatever you are trying to select. Many of the methods and limitations beyond that point are the same as they were in the last two sections.
+Lastly, you can select subservers using their hosts. To begin selecting using hosts, type `::` before whatever you are trying to select. Many of the methods and limitations beyond that point are the same as they were in the last two sections.
 
 **Selecting all Subservers that belong to a single Host:**<br>
 ```
@@ -270,13 +270,13 @@ Lastly, you can select subservers using their hosts. To begin selecting using ho
 ```
 <br>
 
-**Selecting all SubServers:** *(SubServers must belong to a Host)*<br>
+**Selecting all Subservers:** *(Subservers must belong to a Host)*<br>
 ```
 /sub cmd ::* say Hello World!
 ```
 <br>
 
-**Selecting all SubServers that the Host you are currently on provides for:**<br>
+**Selecting all Subservers that the Host you are currently on provides for:**<br>
 ```
 /sub cmd ::. say Hello World!
 ```
