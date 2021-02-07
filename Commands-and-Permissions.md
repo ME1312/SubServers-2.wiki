@@ -67,7 +67,7 @@ This info will differ depending on where you send the command. Sending the comma
 Reloads the specified portion of SubServers.Bungee and its connected apps. Use this command to avoid restarting all the time.<br>
 
 Although it may accept many values, this command only has 4 reload modes:<br>
- **->** `templates`: Reloads/Resends only template data<br>
+ **->** `templates`: Reloads/Resends template data only<br>
  **->** `servers`: Reloads SubServers' configs and searches for new servers<br>
  **->** `bungee`: Reloads BungeeCord, SubServers, and your plugins<br>
  **->** `hard`: Reloads BungeeCord, SubServers, and your plugins, discarding existing data from memory<br><br>
