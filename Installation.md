@@ -35,7 +35,7 @@ The main SubServers 2 app is known as SubServers.Bungee. If you came from that p
 2. Name it `BungeeCord.jar` (case-sensitive)
 3. Download your favorite commit of SubServers.Bungee ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 4. Put them both in a folder together
-5. You can now launch SubServers via your terminal: `java -jar SubServers.Bungee.jar`
+5. You can now launch SubServers.Bungee via your terminal: `java -jar SubServers.Bungee.jar`
 6. All commands can be accessed in console using `/sub help`
 
 ### Tips for first-time users of SubServers
@@ -66,7 +66,7 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 10. Enter your SubData Direct info<br>
   10.1. Follow the instructions provided to you by SubServers.Bungee when you started it<br>
   10.2. Change `Settings > SubData > Name` to whatever you named this host in SubServers.Bungee's config.yml
-11. You can now startup your host
+11. You can now start up your host
 12. All SubServers.Host commands can be accessed in console by using `/help`
 
 ## SubServers.Sync
@@ -78,7 +78,7 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 6. Enter your SubData Direct info in `~/SubServers/sync.yml`<br>
   6.1. Follow the instructions provided to you by SubServers.Bungee when you started it<br>
   6.2. Change `Settings > SubData > Name` to whatever you want this proxy to be called (optional)
-7. You can now launch SubServers via your terminal: `java -jar SubServers.Sync.jar`
+7. You can now launch SubServers.Sync via your terminal: `java -jar SubServers.Sync.jar`
 8. All commands can be accessed in console using `/sub help`
 
 ### Patching in BungeeCord
@@ -102,5 +102,5 @@ This is an extra set of steps you may need to do if SubServers.Sync cannot find 
 ## SubServers.Console
 1. Download your favorite commit of SubServers.Console ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 2. Put SubServers.Console into your proxy's plugins
-3. Start your proxy
+3. You can now start up your proxy
 4. You can now access the commands `/popout` and `/autopopout`
