@@ -142,7 +142,7 @@ TitleManager's API is used to enable title messages for SubServers.Client.Bukkit
 
 
 # Bukkit Item Naming
-Item naming is something that's changed over the years, but SubServers.Client.Bukkit supports Minecraft versions all the way back to 1.7.10. So, here are the naming schemes available to you.
+Item naming is something that's changed over the years, and SubServers.Client.Bukkit supports Minecraft versions all the way back to 1.7.10. So, here are the naming schemes available to you.
 
 ## Numeric IDs
 Numeric IDs were removed in 1.13, but if your servers are old enough, you can still make use of them in SubServers.
