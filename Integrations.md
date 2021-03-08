@@ -164,6 +164,8 @@ minecraft:carrot  <- Carrots
 Before Mojang started naming their items, Bukkit decided to give everything a name of their own, creating a third naming scheme. While also removed in 1.13, Spigot's plugin compatibility layer keeps this naming scheme alive, making it somewhat of a bridge between versions. As such, `bukkit:grass` shows the same item in both 1.12 and 1.13.
 ```
 bukkit:stone       <- Smooth Stone
+bukkit:stone:0     <- Smooth Stone (again)
+bukkit:stone:1     <- Granite
 bukkit:grass       <- Grass Block
 bukkit:carrot_item <- Carrots
 ```
