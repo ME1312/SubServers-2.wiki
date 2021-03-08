@@ -6,8 +6,9 @@ This page will let you know what other plugins SubServers apps will interact wit
 > [Bukkit Legacy Item API](https://github.com/ME1312/SubServers-2/wiki/Integrations#Bukkit-Legacy-Item-API)<br>
 
 # PlaceholderAPI
-SubServers.Client.Bukkit provides PlaceholderAPI placeholders to those who want to use them. Naturally, we took this format to the extremes, so we needed our own page to explain these properly.<br><br>
+SubServers.Client.Bukkit provides PlaceholderAPI placeholders to those who want to use them. Naturally, we took this format to the extremes, so we needed our own page to explain these properly.<br>
 
+### Using Placeholders
 Like PlaceholderAPI's own BungeeCord placeholders, these placeholders use caching. To keep network resources down, we don't start requesting data until a placeholder is actually used. If you know you're going to use a placeholder and want immediate results, enable `PlaceholderAPI-Ready` in `config.yml`.<br><br>
 
 There are three prefixes for placeholders:
@@ -32,13 +33,13 @@ You can also use other methods and placeholders in arguments and custom response
 %subservers_subserver.online()<&b$redisbungee_example$ online>% - Uses the `%redisbungee_example%` placeholder
 ```
 
-## The Placeholders
+## Valid Placeholders
 ```
 %subservers_example()%
 %subservers_players()%
 ```
 
-### Proxy Placeholders
+### *For Proxies*
 ```
 %subservers_proxies()%
 %subservers_proxy.displayname(Proxy)%
@@ -51,7 +52,7 @@ You can also use other methods and placeholders in arguments and custom response
 ```
 If you don't select a proxy, the master proxy will be selected (if it's available).
 
-### Host Placeholders
+### *For Hosts*
 ```
 %subservers_hosts()%
 %subservers_host.displayname(Host)%
@@ -73,7 +74,7 @@ If you don't select a proxy, the master proxy will be selected (if it's availabl
 ```
 If you don't select a host, the one this subserver exists on will be selected if it exists as one.
 
-### Group Placeholders
+### *For Groups*
 ```
 %subservers_groups()%
 %subservers_group.servers(Group)%
@@ -81,7 +82,7 @@ If you don't select a host, the one this subserver exists on will be selected if
 ```
 There is no default for selecting groups.
 
-### Server Placeholders
+### *For Servers*
 ```
 %subservers_servers()%
 %subservers_server.displayname(Server)%
@@ -99,7 +100,7 @@ There is no default for selecting groups.
 ```
 If you don't select a server, this server will be selected.
 
-### Subserver Placeholders
+### *For Subservers*
 ```
 %subservers_subservers()%
 %subservers_subserver.displayname(Subserver)%
