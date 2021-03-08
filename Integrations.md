@@ -132,8 +132,13 @@ If you don't select a server, this server will be selected.
 %subservers_subserver.subdata.subchannels(Subserver)%
 %subservers_subserver.signature(Subserver)%
 ```
-If you don't select a subserver, this subserver will be selected if it exists as one.
+If you don't select a subserver, this subserver will be selected if it exists as one.<br><br>
 
+
+# TitleManager
+API for title messages didn't get added into Bukkit until 1.11. So, until then, we had to use something else.
+
+TitleManager's API is used to enable title messages for SubServers.Client.Bukkit on servers older than 1.11. That's all there really is to say about it.<br><br>
 
 
 # Bukkit Item Naming
@@ -161,3 +166,5 @@ Before Mojang started naming their items, Bukkit decided to give everything a na
 bukkit:stone       <- Smooth Stone
 bukkit:grass       <- Grass Block
 bukkit:carrot_item <- Carrots
+```
+<br><br>
