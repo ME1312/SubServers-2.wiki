@@ -3,7 +3,7 @@ This page will let you know what other plugins SubServers apps will interact wit
 > **Topics on This Page:**<br>
 > [PlaceholderAPI](https://github.com/ME1312/SubServers-2/wiki/Integrations#PlaceholderAPI)<br>
 > [TitleManager](https://github.com/ME1312/SubServers-2/wiki/Integrations#TitleManager)<br>
-> [Bukkit Legacy Item API](https://github.com/ME1312/SubServers-2/wiki/Integrations#Bukkit-Legacy-Item-API)<br>
+> [Bukkit Item Naming](https://github.com/ME1312/SubServers-2/wiki/Integrations#Bukkit-Item-Naming)<br>
 
 # PlaceholderAPI
 SubServers.Client.Bukkit provides PlaceholderAPI placeholders to those who want to use them. Naturally, we took this format to the extremes, so we needed our own page to explain these properly.<br>
@@ -133,3 +133,31 @@ If you don't select a server, this server will be selected.
 %subservers_subserver.signature(Subserver)%
 ```
 If you don't select a subserver, this subserver will be selected if it exists as one.
+
+
+
+# Bukkit Item Naming
+Item naming is something that's changed over the years, but SubServers.Client.Bukkit supports Minecraft versions all the way back to 1.7.10. So, here are the naming schemes available to you.
+
+## Numeric IDs
+Numeric IDs were removed in 1.13, but if your servers are old enough, you can still make use of them in SubServers.
+```
+1   <- Smooth Stone
+1:0 <- Smooth Stone (again)
+1:1 <- Granite
+```
+
+## Named IDs
+These existed in the older versions, but were not finalized until 1.13. This means that, for example, `minecraft:grass` will show a different item entirely in 1.12 and 1.13.
+```
+minecraft:stone   <- Smooth Stone
+minecraft:granite <- Granite
+minecraft:carrot  <- Carrots
+```
+
+## Legacy Bukkit Material IDs
+Before Mojang started naming their items, Bukkit decided to give everything a name of their own, creating a third naming scheme. While also removed in 1.13, Spigot's plugin compatibility layer keeps this naming scheme alive, making it somewhat of a bridge between versions. As such, `bukkit:grass` shows the same item in both 1.12 and 1.13.
+```
+bukkit:stone       <- Smooth Stone
+bukkit:grass       <- Grass Block
+bukkit:carrot_item <- Carrots
