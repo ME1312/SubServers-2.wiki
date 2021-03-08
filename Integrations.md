@@ -156,7 +156,7 @@ Numeric IDs were removed in 1.13, but if your servers are old enough, you can st
 These existed in the older versions, but were not finalized until 1.13. This means that, for example, `minecraft:grass` will show a different item entirely in 1.12 and 1.13.
 ```
 minecraft:stone   <- Smooth Stone
-minecraft:granite <- Granite
+minecraft:granite <- Granite (1.13)
 minecraft:carrot  <- Carrots
 ```
 
