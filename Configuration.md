@@ -211,7 +211,6 @@ Settings:
     Name: 'ExampleHost'
     Address: '127.0.0.1:4391'
     Password: 'default'
-    Encryption: 'AES'
 ```
 `Settings` **[Object]**: Settings for the SubServers.Host add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
