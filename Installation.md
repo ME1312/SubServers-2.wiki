@@ -47,7 +47,7 @@ This is an extra set of steps you may need to do if SubServers.Bungee cannot fin
 1. For Windows users, put the path to your JDK in your PATH variable. ([Click Here](https://www.youtube.com/watch?v=OpOTVwETq74) for a tutorial)
 2. Download SubServers.Patcher ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 3. Open Bash in this folder and run this command: `sh SubServers.Patcher.sh BungeeCord.jar SubServers.Bungee.jar`
-4. Once finished, you should be able to use the SubServers.Patched.jar on it's own
+4. Once finished, you should be able to use the SubServers.Patched.jar on its own
 
 ## SubServers.Host
 This installation can be confusing to those who are not tech savvy, so a [video version of these instructions is available here.](https://www.youtube.com/watch?v=CFuiMgN--yM)
@@ -63,8 +63,8 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 7. Change `Driver` to `NETWORK`
 8. Change `Address` to the address of where SubServers.Host will be
 9. Open config.yml for SubServers.Host
-10. Enter your SubData Direct info<br>
-  10.1. Follow the instructions provided to you by SubServers.Bungee when you started it<br>
+10. Tell it how to connect to SubData<br>
+  10.1. Don't forget the [extra encryption instructions](https://github.com/ME1312/SubServers-2/wiki/SubData#connecting-to-subdata) provided to you by SubServers.Bungee at startup<br>
   10.2. Change `Settings > SubData > Name` to whatever you named this host in SubServers.Bungee's config.yml
 11. You can now start up your host
 12. All SubServers.Host commands can be accessed in console by using `/help`
@@ -75,8 +75,8 @@ This installation can be confusing to those who are not tech savvy, so a [video 
 3. Download your favorite commit of SubServers.Sync ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 4. Put them both in a folder together
 5. Start SubServers.Sync (it should give you an error)
-6. Enter your SubData Direct info in `~/SubServers/sync.yml`<br>
-  6.1. Follow the instructions provided to you by SubServers.Bungee when you started it<br>
+6. Tell it how to connect to SubData<br>
+  6.1. Don't forget the [extra encryption instructions](https://github.com/ME1312/SubServers-2/wiki/SubData#connecting-to-subdata) provided to you by SubServers.Bungee at startup<br>
   6.2. Change `Settings > SubData > Name` to whatever you want this proxy to be called (optional)
 7. You can now launch SubServers.Sync via your terminal: `java -jar SubServers.Sync.jar`
 8. All commands can be accessed in console using `/sub help`
@@ -86,16 +86,16 @@ This is an extra set of steps you may need to do if SubServers.Sync cannot find 
 1. For Windows users, put the path to your JDK in your PATH variable. ([Click Here](https://www.youtube.com/watch?v=OpOTVwETq74) for a tutorial)
 2. Download SubServers.Patcher ([Click Here](https://dev.me1312.net/jenkins/job/SubServers%20Platform/) for the latest commit)
 3. Open Bash in this folder and run this command: `sh SubServers.Patcher.sh BungeeCord.jar SubServers.Sync.jar`
-4. Once finished, you should be able to use the SubServers.Patched.jar on it's own
+4. Once finished, you should be able to use the SubServers.Patched.jar on its own
 
 ## SubServers.Client
 1. Download your favorite commit of SubServers.Client ([Click Here](https://github.com/ME1312/SubServers-2/tree/master/Artifacts) for the latest commit)
 2. Put SubServers.Client into your server's plugins folder
 3. Start, then stop your server
 4. Open config.yml
-5. Enter your SubData Direct info<br>
-  5.1. Follow the instructions provided to you by SubServers.Bungee when you started it<br>
-  5.2. Change `Settings > SubData > Name` to whatever you named this server in BungeeCord/SubServers (optional, unless auto-linking fails)
+5. Tell it how to connect to SubData<br>
+  5.1. Don't forget the [extra encryption instructions](https://github.com/ME1312/SubServers-2/wiki/SubData#connecting-to-subdata) provided to you by SubServers.Bungee at startup<br>
+  5.2. Change `Settings > SubData > Name` to whatever you named this server in BungeeCord/SubServers (optional, unless otherwise specified)
 6. You can now start up your server
 7. All SubServers.Client commands can be accessed in-game by using `/sub help`
 
