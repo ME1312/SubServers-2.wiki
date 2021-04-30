@@ -69,7 +69,7 @@ Reloads the specified portion of SubServers.Bungee and its connected apps. Use t
 Although it may accept many values, this command only has 4 reload modes:<br>
  **->** `templates`: Reloads/Resends template data only<br>
  **->** `servers`: Reloads SubServers' configs and searches for new servers<br>
- **->** `bungee`: Reloads BungeeCord, SubServers, and your plugins<br>
+ **->** `bungee`: Reloads BungeeCord, SubServers, and your plugins (`/greload` uses this mode)<br>
  **->** `hard`: Reloads BungeeCord, SubServers, and your plugins, discarding existing data from memory<br><br>
 
 
