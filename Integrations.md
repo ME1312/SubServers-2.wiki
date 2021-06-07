@@ -6,7 +6,7 @@ This page will let you know what other plugins SubServers apps will interact wit
 > [Bukkit Item Naming](https://github.com/ME1312/SubServers-2/wiki/Integrations#Bukkit-Item-Naming)<br>
 
 # PlaceholderAPI
-SubServers.Client.Bukkit provides PlaceholderAPI placeholders to those who want to use them. Naturally, we took this format to the extremes, so we needed our own page to explain these properly.<br>
+SubServers.Client.Bukkit provides [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders to those who want to use them. Naturally, we took this format to the extremes, so we needed our own page to explain these properly.<br>
 
 ### Using Placeholders
 Like PlaceholderAPI's own BungeeCord placeholders, these placeholders use caching. To keep network resources down, we don't start requesting data until a placeholder is actually used. If you know you're going to use a placeholder and want immediate results, enable `PlaceholderAPI-Ready` in `config.yml`.<br><br>
@@ -138,7 +138,7 @@ If you don't select a subserver, this subserver will be selected if it exists as
 # TitleAPI
 API for title messages didn't get added into Bukkit until 1.11. So, until then, we had to use something else.
 
-TitleAPI adds an API that is used to deliver title messages in SubServers.Client.Bukkit on servers older than 1.11.<br>
+[TitleAPI](https://www.spigotmc.org/resources/titleapi.1325/) adds an API that is used to deliver title messages in SubServers.Client.Bukkit for 1.8, 1.9, and 1.10 servers.<br>
 That's all there really is to say about it.<br><br>
 
 
