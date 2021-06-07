@@ -2,7 +2,7 @@ This page will let you know what other plugins SubServers apps will interact wit
 
 > **Topics on This Page:**<br>
 > [PlaceholderAPI](https://github.com/ME1312/SubServers-2/wiki/Integrations#PlaceholderAPI)<br>
-> [TitleManager](https://github.com/ME1312/SubServers-2/wiki/Integrations#TitleManager)<br>
+> [TitleAPI](https://github.com/ME1312/SubServers-2/wiki/Integrations#TitleAPI)<br>
 > [Bukkit Item Naming](https://github.com/ME1312/SubServers-2/wiki/Integrations#Bukkit-Item-Naming)<br>
 
 # PlaceholderAPI
@@ -135,10 +135,11 @@ If you don't select a server, this server will be selected.
 If you don't select a subserver, this subserver will be selected if it exists as one.<br><br>
 
 
-# TitleManager
+# TitleAPI
 API for title messages didn't get added into Bukkit until 1.11. So, until then, we had to use something else.
 
-TitleManager's API is used to enable title messages for SubServers.Client.Bukkit on servers older than 1.11. That's all there really is to say about it.<br><br>
+TitleAPI adds an API that is used to deliver title messages in SubServers.Client.Bukkit on servers older than 1.11.<br>
+That's all there really is to say about it.<br><br>
 
 
 # Bukkit Item Naming
