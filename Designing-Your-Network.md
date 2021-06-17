@@ -22,7 +22,7 @@ This app connects to your SubData Server and allows you to manage servers on oth
 So, you need a insane amount of servers to cover a ridiculous amount of players? Oh, and things like redundancy are important to you now? Okay, we can handle that.<br><br>
 
 **SubServers.Bungee**<br>
-We suggest to completely ignore the fact that this app can act as a proxy for players. We also suggest to completely ignore the fact that this app can act as a host for servers.<br>
+Here, we suggest to completely ignore the fact that this app can act as a proxy for players. We also suggest to completely ignore the fact that this app can act as a host for servers.<br>
 
 
 This slightly different approach to using SubServers.Bungee makes it 100% a SubData Server, Server Manager, and *nothing else*. This means it can devote all of its resources to doing those things instead of messing around with player connections and related plugins.<br>
@@ -34,4 +34,4 @@ Additionally, we acknowledge that SubServers.Bungee is, indeed, a single point o
 This time, all of your servers will be hosted by SubServers.Host instances. These can (and should) be placed on different machines. Use as many as you need!<br><br>
 
 **SubServers.Sync**<br>
-These provide proxies for your players. Again, these can be placed on different machines if desired. If just one isn't enough, use as many as you need!
+These provide proxies for your players. These can also be placed on different machines, if desired. If just one isn't enough, use as many as you need!
