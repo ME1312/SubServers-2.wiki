@@ -34,4 +34,4 @@ Additionally, we acknowledge that SubServers.Bungee is, indeed, a single point o
 This time, all of your servers will be hosted by SubServers.Host instances. These can (and should) be placed on different machines. Use as many as you need!<br><br>
 
 **SubServers.Sync**<br>
-These provide proxies for your players. These can also be placed on different machines, if desired. If just one isn't enough, use as many as you need!
+These provide proxies for your players. These can also be placed on different machines if desired. If just one isn't enough, use as many as you need!
