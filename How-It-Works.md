@@ -1,5 +1,5 @@
 ![https://i.postimg.cc/TwgrGznb/Sub-Servers-2.png](https://i.postimg.cc/TwgrGznb/Sub-Servers-2.png)<br>
-Above is a chart showing the relationship that the various apps have with each other. For this discussion, SubServers.Client has been installed on all the servers. For the more useful, recommended network topologies, see [*Designing Your Network*](https://github.com/ME1312/SubServers-2/wiki/Designing-Your-Network).
+Above is a chart showing the relationship that the various apps have with each other. For this discussion, SubServers.Client has been installed on all servers. For the more useful, recommended network topologies, see [*Designing Your Network*](https://github.com/ME1312/SubServers-2/wiki/Designing-Your-Network).
 
 ### Legend
 The **Yellow Arrow** represents a player connection<br>
