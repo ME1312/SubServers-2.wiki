@@ -42,6 +42,7 @@ servers:
     address: localhost:25565
     restricted: false
     hidden: false
+    extra: {}
 ```
 `servers` **[Object]**: Settings for each Server. It is required that you have at least one server defined here for BungeeCord to start. Note that servers defined here may be overridden by SubServers with the same name. When this happens, the configuration options for the SubServer will overwrite the options saved here; making the content of these values redundant.<br>
 &nbsp; &nbsp; `<Server Name>` **[Object]**: The name of this group of settings is the name of your server<br>
@@ -51,6 +52,7 @@ servers:
 &nbsp; &nbsp; &nbsp; &nbsp; `address` **[Socket Address]**: Tell BungeeCord how to connect to the server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `restricted` **[Boolean]**: Require players to have a permission to be able join the server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `hidden` **[Boolean]** (Optional): Hide the server from server list commands like `/server`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `extra` **[Object]** (Optional): A key/value store of data that plugins can make use of<br>
 <br>
 ### /SubServers/config.yml (Global Configuration)
 This is the main configuration file for the SubServers platform. Other add-ons use settings in this configuration in addition to their own to work properly.
@@ -93,7 +95,7 @@ Settings:
 &nbsp; &nbsp; &nbsp; &nbsp; `Forward-Servers` **[Boolean]**: Whether or not to forward the SubServers<br>
 &nbsp; &nbsp; `SubData` **[Object]**: Settings for the SubData Server<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: Address for SubData to listen on (`0.0.0.0` for all addresses)<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]**: Password required for incoming connections<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]** (Optional): Password for incoming AES connections<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Encryption` **[Enum Value]**: Set which cipher to use for encrypting SubData. Valid values include, but are not limited to:<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `NONE`: Disables encryption<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **->** `AES`: An alias for AES-128<br>
@@ -117,6 +119,7 @@ Hosts:
     Directory: './SubServers/Servers'
     Git-Bash: '%ProgramFiles%\Git'
     Log-Creator: true
+    Extra: {}
 ```
 `Hosts` **[Object]**: Settings for each Host<br>
 &nbsp; &nbsp; `<Host Name>` **[Object]**: The name of this group of settings is the name of the host<br>
@@ -130,6 +133,7 @@ Hosts:
 &nbsp; &nbsp; &nbsp; &nbsp; `Directory` **[File Path]**: Path to where the servers will be saved on the machine<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Git-Bash` **[File Path]** (Windows Only): Path to the install location of Git Bash. This value can include system variables.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Log-Creator` **[Boolean]**: Whether SubCreator should log the output of it's scripts to console<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Extra` **[Object]** (Optional): A key/value store of data that plugins can make use of<br>
 <br>
 ### /SubServers/servers.yml (Global Configuration)
 This is the configuration file that defines the SubServers themselves. Other add-ons use settings in this configuration in addition to their own to work properly.
@@ -157,6 +161,7 @@ Servers:
     Incompatible:
     - 'OtherServer'
     Hidden: false
+    Extra: {}
 ```
 `Settings` **[Object]**: Settings for the SubServers.Bungee add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
@@ -189,6 +194,7 @@ Servers:
 &nbsp; &nbsp; &nbsp; &nbsp; `Restricted` **[Boolean]**: Require players to have a permission to be able join the subserver<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Incompatible` **[Enum Value List]** (Optional): List of subservers that cannot be run at the same time as this one<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Hidden` **[Boolean]** (Optional): Hide the server from subserver list commands like `/server`<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Extra` **[Object]** (Optional): A key/value store of data that plugins can make use of<br>
 <br>
 ### /SubServers/lang.yml (Global Language File)
 This a language file containing all messages that are visible to players. It is updated quite frequently and is pretty self explanatory in it's structure. Everything in the `Lang` object is a Colored String that you may change as needed.<br>
@@ -223,7 +229,7 @@ Settings:
 &nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Name` **[Enum Value]**: The name of the Host as defined in the global configuration. Additionally, the host specified needs to be equipped with a driver that can handle a SubData connection.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]** (Optional): The password to login with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]** (Optional): The password to login with AES<br>
 <br>
 ## SubServers.Sync
 ### /SubServers/sync.yml
@@ -259,7 +265,7 @@ Settings:
 &nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Name` **[String]** (Optional): The name that this proxy will be registered with. If this value is not present it will use a randomly generated UUID.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]** (Optional): The password to login with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]** (Optional): The password to login with AES<br>
 <br>
 ```yml
 Sync:
@@ -302,4 +308,4 @@ Settings:
 &nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Name` **[Enum Value]** (Optional): The name of the Server as defined in the global or bungee configuration. When this value is not present the server will try to guess which server this connection belongs to using it's address and port number. If this fails, this value becomes required.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
-&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]** (Optional): The password to login with<br>
+&nbsp; &nbsp; &nbsp; &nbsp; `Password` **[String]** (Optional): The password to login with AES<br>
