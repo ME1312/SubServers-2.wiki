@@ -18,9 +18,12 @@
 > [*Commands and Permissions*](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions)<br>
 > [*Developer API Documentation*](https://github.com/ME1312/SubServers-2/wiki/SubAPI)<br>
 
+<br>
 
 ### Disclaimers
-\*The templates included with SubCreator may not work on all systems<br>
-&bull; If you used a shared host this might be against their Terms Of Service. Use at your own risk<br>
-&bull; By using SubCreator, you agree to the [Minecraft End User License Agreement](https://minecraft.net/terms)<br>
-&bull; Spigot and BungeeCord jar files are not included with these apps
+> *\*The templates included with SubCreator may not work on all systems*<br>
+> *&bull; If you used a shared host this might be against their Terms Of Service. Use at your own risk*<br>
+> *&bull; By using SubCreator, you agree to the [Minecraft End User License Agreement](https://minecraft.net/terms)*<br>
+> *&bull; Spigot and BungeeCord jar files are not included with these apps*
+
+<br><br>
