@@ -49,7 +49,7 @@ Template:
 ```
 `Template` **[Object]**: Settings container for this template. All of these values are optional unless otherwise specified. See [Configuration](https://github.com/ME1312/SubServers-2/wiki/Configuration) for more info on the value types and modifiers used here.<br>
 &nbsp; &nbsp; `Enabled` **[Boolean]**: Set whether this template is enabled<br>
-&nbsp; &nbsp; `Internal` **[Boolean]**: Mark this template for internal use, restricting access to this template to those that `Import` it<br>
+&nbsp; &nbsp; `Internal` **[Boolean]**: Mark this template for internal use only (effectively making it `Import` only)<br>
 &nbsp; &nbsp; `Display` **[String]**: Set the display name of this template<br>
 &nbsp; &nbsp; `Icon` **[Item]**: Set the [item icon](https://github.com/ME1312/SubServers-2/wiki/Integrations#bukkit-item-naming) of this template<br>
 &nbsp; &nbsp; `Build` **[Object]**: SubCreator build options<br>
