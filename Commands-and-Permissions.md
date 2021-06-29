@@ -208,13 +208,16 @@ Lastly, this command can also be used to change the template of a subserver. Cha
 
 ## /sub delete
 **Aliases:** `del`, `delete`, `remove`<br>
+**Permission:** `subservers.subserver.<SubServers>.delete`<br>
 **Usage:** `/sub delete <Subservers>`<br>
 **Examples:**<br>
 &nbsp; &nbsp; `/sub delete Server2`<br><br>
 
 Removes one or more subservers from the network and moves its files to the `Recently Deleted` folder.<br>
 
-It should be noted that this is functionally the same internally as the API methods starting with `.recycle`, which are different from the API methods starting with `.delete` that actually permanently delete a server's files on disk. Even so, due to the destructive nature of this command, it is not available for in-game users.<br><br>
+It should be noted that this is functionally the same internally as the API methods starting with `.recycle`, which are different from the API methods starting with `.delete` that actually permanently delete a server's files on disk.<br>
+
+Even so, due to the destructive nature of this command, it is not available for in-game users by default. Should you choose to enable this, it will require you to have its permission assigned to you directly as it is not included in the wildcard permission.<br><br>
 
 
 # Selecting Multiple Servers
