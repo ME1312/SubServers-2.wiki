@@ -302,7 +302,7 @@ Settings:
 `Settings` **[Object]**: Settings for the SubServers.Client plugin<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
 &nbsp; &nbsp; `API-Only-Mode` **[Boolean]**: Whether the interface and commands will be available (toggles API-only mode)<br>
-&nbsp; &nbsp; `Allow-Deletion` **[Boolean]**: Enables `/sub delete` on this server. **Doing so is <u>not</u> recommended.**<br>
+&nbsp; &nbsp; `Allow-Deletion` **[Boolean]**: Enables the `/sub delete` command on this server<br>
 &nbsp; &nbsp; `Show-Addresses` **[Boolean]**: Toggle server addresses' visibility in the interface<br>
 &nbsp; &nbsp; `Use-Title-Messages` **[Boolean]**: Toggle the use of title messages in the interface<br>
 &nbsp; &nbsp; `PlaceholderAPI-Ready` **[Boolean]**: Starts caching for PAPI immediately instead of waiting for a placeholder to be used<br>
