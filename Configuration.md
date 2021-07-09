@@ -59,6 +59,7 @@ This is the main configuration file for the SubServers platform. Other add-ons u
 ```yml
 Settings:
   Version: '00w00a'
+  Strict-Server-Linking: true
   Disabled-Overrides:
   - '/server'
   Smart-Fallback:
@@ -81,6 +82,7 @@ Settings:
 ```
 `Settings` **[Object]**: Settings for the SubServers.Bungee add-on<br>
 &nbsp; &nbsp; `Version` **[Version]** (System): Configuration version<br>
+&nbsp; &nbsp; `Strict-Server-Linking` **[Boolean]**: Keeps servers from creating new connection definitions during server linking<br>
 &nbsp; &nbsp; `Disabled-Overrides` **[String List]**: Disables certain features that SubServers overrides by name. Valid values:<br>
 &nbsp; &nbsp; &nbsp; &nbsp; **->** `/server`: SubServers' version of `/server`<br>
 &nbsp; &nbsp; &nbsp; &nbsp; **->** `/glist`: SubServers' version of `/glist`<br>
@@ -294,6 +296,7 @@ Settings:
   Use-Title-Messages: true
   PlaceholderAPI-Ready: false
   PlaceholderAPI-Cache-Interval: 300
+  Connect-Address: '192.168.1.34'
   SubData:
     Name: 'Example'
     Address: '127.0.0.1:4391'
@@ -307,6 +310,7 @@ Settings:
 &nbsp; &nbsp; `Use-Title-Messages` **[Boolean]**: Toggle the use of title messages in the interface<br>
 &nbsp; &nbsp; `PlaceholderAPI-Ready` **[Boolean]**: Starts caching for PAPI immediately instead of waiting for a placeholder to be used<br>
 &nbsp; &nbsp; `PlaceholderAPI-Cache-Interval` **[Integer]** (Optional): Adjusts how quickly PAPI refreshes this cache (in seconds)<br>
+&nbsp; &nbsp; `Connect-Address` **[Address]** (Optional): The address with which proxies will route players to connect to this server<br>
 &nbsp; &nbsp; `SubData` **[Object]**: Settings to connect to SubData with<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Name` **[Enum Value]** (Optional): The name of the Server as defined in the global or bungee configuration. When this value is not present the server will try to guess which server this connection belongs to using it's address and port number. If this fails, this value becomes required.<br>
 &nbsp; &nbsp; &nbsp; &nbsp; `Address` **[Socket Address]**: The address to connect to the SubData Server with<br>
