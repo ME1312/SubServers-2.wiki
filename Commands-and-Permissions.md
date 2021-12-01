@@ -223,7 +223,7 @@ Even so, due to the destructive nature of this command, it is not available for 
 # Selecting Multiple Servers
 Some commands on this page allow you to perform the same action on multiple servers without having to retype the command every time. In a similar fashion, some permissions can use these same methods to grant a permission on multiple servers.<br><br>
 
-**Selecting a single Server:**<br>
+**Selecting a Server directly:**<br>
 This is as easy as it gets. We will be using this example throughout this section.<br>
 ```
 /sub cmd Server1 say Hello World!
@@ -254,7 +254,7 @@ Speaking of wildcard symbols, this one is used to select the server you are curr
 ## Selecting Multiple Servers using Groups
 You can also use groups to select servers. To begin selecting using groups, type a `:` before whatever you are trying to select. Many of the methods and limitations beyond that point are the same as they were in the last section.
 
-**Selecting all Servers that belong to a single Group:**<br>
+**Selecting all Servers that belong to a specific Group:**<br>
 ```
 /sub cmd :Group1 say Hello World!
 ```
@@ -281,7 +281,7 @@ You can also use groups to select servers. To begin selecting using groups, type
 ## Selecting Multiple Subservers using Hosts
 Lastly, you can select subservers using their hosts. To begin selecting using hosts, type `::` before whatever you are trying to select. Many of the methods and limitations beyond that point are the same as they were in the last two sections.
 
-**Selecting all Subservers that belong to a single Host:**<br>
+**Selecting all Subservers that belong to a specific Host:**<br>
 ```
 /sub cmd ::Host1 say Hello World!
 ```
