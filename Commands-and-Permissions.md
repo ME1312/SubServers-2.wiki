@@ -132,14 +132,14 @@ Stopping subservers in this way can make you lose unsaved data though, so it is 
 
 ## /sub command
 **Aliases:** `cmd`, `command`<br>
-**Permission:** `subservers.subserver.<SubServers>.command`<br>
-**Usage:** `/sub command <Subservers> <Command> [Args...]`<br>
+**Permission:** `subservers.subserver.<Servers>.command`<br>
+**Usage:** `/sub command <Servers> <Command> [Args...]`<br>
 **Examples:**<br>
 &nbsp; &nbsp; `/sub command Server1 version`<br>
 &nbsp; &nbsp; `/sub command Server1 op Notch`<br>
 &nbsp; &nbsp; `/sub command Server1 say Hello World!`<br><br>
 
-Sends a command to the console of one or more subservers on the network.<br><br>
+Sends a command to the console of one or more servers on the network.<br><br>
 
 
 ## /sub sudo
