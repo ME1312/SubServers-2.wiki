@@ -223,14 +223,14 @@ Even so, due to the destructive nature of this command, it is not available for 
 # Selecting Multiple Servers
 Some commands on this page allow you to perform the same action on multiple servers without having to retype the command every time. In a similar fashion, some permissions can use these same methods to grant a permission on multiple servers.<br><br>
 
-**Selecting a Server directly:**<br>
+**Selecting a Server:**<br>
 This is as easy as it gets. We will be using this example throughout this section.<br>
 ```
 /sub cmd Server1 say Hello World!
 ```
 <br>
 
-**Selecting multiple Servers directly:**<br>
+**Selecting multiple Servers:**<br>
 If you just want to select multiple servers, this will do the job. It's essentially just a comma separated list. Although, if you have to select these same servers frequently, you may want to check out the methods after this one. Also, this method cannot be used in permissions.
 ```
 /sub cmd Server1, Server2, Server3 say Hello World!
