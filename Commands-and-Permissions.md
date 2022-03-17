@@ -317,6 +317,6 @@ Server signs are magic blocks that allow players to start and/or join subservers
 
 An admin with the above permission can turn a regular old sign into a server sign by writing `[SubServers]` on the first line, and the name of a subserver on the second. In an instant, all four lines will be replaced by that which was globally configured in `lang.yml`, with [native placeholder support](https://github.com/ME1312/SubServers-2/wiki/Integrations#placeholderapi).
 
-At this point, you should think about securing the area if you haven't already. Signs are fragile things, so you should protect them with plugins that have been painstakingly built to serve that purpose. In other words, SubServers intentionally provides only the bare minimum in terms of block protection. <ins>Please do not file a bug report because someone broke your sign.</ins>
+At this point, you should think about securing the area if you haven't already. Signs are fragile things, so you should protect them using plugins that have been painstakingly built to serve that purpose. In other words, SubServers intentionally provides only the bare minimum in terms of block protection. <ins>Please do not file a bug report because someone broke your sign.</ins>
 
 <br><br><br>
