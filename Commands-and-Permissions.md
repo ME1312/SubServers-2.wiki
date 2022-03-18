@@ -310,7 +310,7 @@ Lastly, you can select subservers using their hosts. To begin selecting using ho
 **Exclusive To:** `SubServers.Client.Bukkit`<br>
 **Permission:** `subservers.teleport`<br><br>
 
-Server signs are magic blocks that allow players to start and/or join subservers of your choosing with a simple click. Even so, only the teleport permission is required for players to interact with the signs.<br><br>
+Server signs are magic blocks that allow players to start and/or join servers of your choosing with a simple click. Even so, only the teleport permission is required for players to interact with the signs.<br><br>
 
 ## Managing Server Signs
 **Permission:** `subservers.signs`<br><br>
