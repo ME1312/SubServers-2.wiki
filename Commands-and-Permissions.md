@@ -8,7 +8,7 @@ This page defines all the commands provided by SubServers apps across your netwo
 
 ### BungeeCord Commands
 
-SubServers does provide for some of the more well-known BungeeCord commands as well as its own for a more seamless experience. For more information about these commands and their permissions, please visit the [BungeeCord Wiki](https://www.spigotmc.org/wiki/bungeecord-commands/).<br><br>
+SubServers provides for some of the more well-known BungeeCord commands alongside as its own for a more seamless experience. For more information about these commands and their permissions, please visit the [BungeeCord Wiki](https://www.spigotmc.org/wiki/bungeecord-commands/).<br><br>
 
 # SubServers Commands
 **Permission:** `subservers.command`<br>
