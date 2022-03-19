@@ -34,6 +34,7 @@ For in-game users, these commands are all handled by SubServers.Client. So when 
 > [/sub create](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-create)<br>
 > [/sub update](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-update)<br>
 > [/sub delete](https://github.com/ME1312/SubServers-2/wiki/Commands-and-Permissions#sub-delete)<br>
+<br>
 
 ## /sub
 **Aliases:** `sub`, `subserver`, `subservers`<br>
