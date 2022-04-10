@@ -26,6 +26,8 @@ So, if you're having trouble using SubServers, make sure your system doesn't hav
 * The following additional commands need to be available in the command line:
   * `curl` or `wget`
   * `git`
+  * `bash`
+  * `setsid` (optional)
 
 ## SubServers.Bungee
 The main SubServers 2 app is known as SubServers.Bungee. If you came from that page, this is probably what you're looking for.<br>
