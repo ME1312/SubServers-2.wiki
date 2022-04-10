@@ -30,7 +30,7 @@ So, if you're having trouble using SubServers, make sure your system doesn't hav
   * `setsid` (optional)
 
 ## SubServers.Bungee
-The main SubServers 2 app is known as SubServers.Bungee. If you came from that page, this is probably what you're looking for.<br>
+The main SubServers 2 app is known as SubServers.Bungee. If you came from that page, this is what you're looking for.<br>
 **Please make sure your system meets the requirements above before continuing.**
 
 1. Download BungeeCord ([Link](https://www.spigotmc.org/link-forums/bungeecord.28/))
